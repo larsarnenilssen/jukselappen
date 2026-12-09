@@ -1,6 +1,6 @@
 {
 "kilde": "vigo-kodeverk",
-"hentet": "2026-10-09T13:33:53.082Z",
+"hentet": "2026-12-09T18:10:27.486Z",
 "fagmerknader": [
 {"kode":"FAM00","nb":"Jf. F-012-08 pkt. 3.3.1.1","nn":"Jf. F-012-08 pkt. 3.3.1.1","se":null,"en":null,"grunnskole":false,"videregaende":true,"fagopplaering":false,"kreverVedlegg":false,"vitnemal":true,"kompetansebevis":true,"utgatt":"2008-12-31"},
 {"kode":"FAM01","nb":"Fritatt fra opplæring","nn":"Friteken frå opplæring","se":"Velton oahpahusas","en":"Exempted from instruction","grunnskole":true,"videregaende":true,"fagopplaering":false,"kreverVedlegg":false,"vitnemal":true,"kompetansebevis":true,"utgatt":null},
@@ -168,6 +168,6 @@
 {"kode":"UKVAL","nb":"Ukvalifisert.","nn":"Ukvalifisert.","se":null,"en":null,"grunnskole":false,"videregaende":true,"fagopplaering":false,"kreverVedlegg":false,"vitnemal":null,"kompetansebevis":null,"utgatt":null,"nr":81},
 {"kode":"UKVAL2","nb":"Ukvalifisert, men koden blir ikke nullstilt av noen rapporter.  Manuelt registrert.","nn":"Ukvalifisert, men koden blir ikke nullstilt av noen rapporter.  Manuelt registrert.","se":null,"en":null,"grunnskole":false,"videregaende":true,"fagopplaering":true,"kreverVedlegg":false,"vitnemal":null,"kompetansebevis":null,"utgatt":null,"nr":82},
 {"kode":"TRUKK","nb":"Søkeren har trukket ønsket.","nn":"Søkeren har trukket ønsket.","se":null,"en":null,"grunnskole":false,"videregaende":true,"fagopplaering":true,"kreverVedlegg":false,"vitnemal":null,"kompetansebevis":null,"utgatt":null,"nr":83},
-{"kode":"NEDL","nb":"Ønsket ugyldig p.g.a. at kurset er nedlagt.","nn":"Ønsket ugyldig p.g.a. at kurset er nedlagt.","se":null,"en":null,"grunnskole":false,"videregaende":true,"fagopplaering":false,"kreverVedlegg":false,"vitnemal":null,"kompetansebevis":null,"utgatt":null,"nr":84}
+{"kode":"NEDL","nb":"Ønsket er passifiert da tilbudet ikke er igangsatt.","nn":"Ønsket er passifiert da tilbudet ikke er igangsatt.","se":null,"en":null,"grunnskole":false,"videregaende":true,"fagopplaering":false,"kreverVedlegg":false,"vitnemal":null,"kompetansebevis":null,"utgatt":null,"nr":84}
 ]
 }

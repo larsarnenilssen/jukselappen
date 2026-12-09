@@ -1,6 +1,6 @@
 # Kobling fra fagkode til årsramme
 
-Laget automatisk (`npm run kobling:rapport`). Kildesjekken lager rapporten på nytt hver mandag etter at Grep er hentet. Grep hentet 2026-10-08.
+Laget automatisk (`npm run kobling:rapport`). Kildesjekken lager rapporten på nytt hver mandag etter at Grep er hentet. Grep hentet 2026-12-09.
 
 Koblingen står i `rules/sfs2213/kobling-fagkode-<periode>.yaml`. Fellesfag kobles eksplisitt per fagkode, utdanningsprogram og trinn. Felles programfag kobles med regler på fagkodeprefiks, utdanningsprogram og trinn. Alt er et forslag som ikke er kontrollert ennå. Se avgjørelse 023.
 
@@ -8,10 +8,10 @@ Koblingen står i `rules/sfs2213/kobling-fagkode-<periode>.yaml`. Fellesfag kobl
 
 | | Fagkoder |
 |---|---:|
-| Fagkoder i videregående i Grep | 1978 |
+| Fagkoder i videregående i Grep | 1983 |
 | Koblet til én årsramme | 1091 |
 | Koblet, men årsrammen avhenger av utdanningsprogram eller trinn (kalkulatoren spør) | 117 |
-| Ikke koblet (listen nederst) | 770 |
+| Ikke koblet (listen nederst) | 775 |
 
 Av de koblede er 744 koblet eksplisitt og 464 med regel.
 
@@ -116,12 +116,12 @@ Fag med årstimer som brukes på et utdanningsprogram og trinn i Grep, men som i
 | Naturbruk (NA) | Vg3 | fellesfag | 2 | KEF1010, KEF1110 |
 | Salg, service og reiseliv (SR) | Vg2 | fellesfag | 2 | KEF1002, KEF1102 |
 | Studiespesialisering (ST) | Vg1 | valgfritt programfag | 2 | KRI1023, KRI1028 |
-| Studiespesialisering (ST) | Vg2 | valgfritt programfag | 6 | KRI1024, KRI1029, REA3065, REA3067 |
-| Studiespesialisering (ST) | Vg3 | valgfritt programfag | 4 | REA3065, REA3067, SAM3066, SAM3067 |
+| Studiespesialisering (ST) | Vg2 | valgfritt programfag | 8 | KRI1024, KRI1029, REA3065, REA3067 |
+| Studiespesialisering (ST) | Vg3 | valgfritt programfag | 5 | REA3065, REA3067, SAM3066, SAM3067 |
 
 ## Fagkoder som ikke er koblet
 
-### Programfag uten rad i vedlegg 1 (4)
+### Programfag uten rad i vedlegg 1 (6)
 
 Programfag med årstimer der ingen regel eller eksplisitt kobling passer: valgfrie programfag vedlegget ikke nevner, og program og trinn uten rad for felles programfag.
 
@@ -131,10 +131,12 @@ Programfag med årstimer der ingen regel eller eksplisitt kobling passer: valgfr
 - REA3067 Matematikk for økonomi (ST Vg2, ST Vg3)
 - SAM3066 Samisk historie og samfunn 1 (ST Vg2, ST Vg3)
 - SAM3067 Samisk historie og samfunn 2 (ST Vg2, ST Vg3)
+- SAM3081 Bærekraft og samfunn (ST Vg2)
+- SAM3082 Bærekraft og innovasjon (ST Vg2, ST Vg3)
 
 </details>
 
-### Programfag uten årstimer i Grep (278)
+### Programfag uten årstimer i Grep (279)
 
 Ofte eksamenskoder (tverrfaglig eksamen) eller vurderingskoder (muntlig). Reglene gjelder bare fag med årstimer.
 
@@ -217,6 +219,7 @@ Ofte eksamenskoder (tverrfaglig eksamen) eller vurderingskoder (muntlig). Reglen
 - HSF1009 Tverrfaglig eksamen, helse- og oppvekstfag, privatister (HS Vg1)
 - HUD2008 Tverrfaglig eksamen hudpleie (HS Vg2)
 - HUD3012 Tverrfaglig eksamen, hudterapifaget (HS Vg3)
+- IDR3023 Friluftsliv 3 (ID Vg1, ID Vg2, ID Vg3)
 - IED2003 Tverrfaglig eksamen interiør og eksponeringsdesign (FD Vg2)
 - IKM1004 Tverrfaglig eksamen, informasjonsteknologi og medieproduksjon, privatister (IM Vg1)
 - INT3006 Tverrfaglig eksamen interiør (FD Vg3)
@@ -421,7 +424,7 @@ Ofte eksamenskoder (tverrfaglig eksamen) eller vurderingskoder (muntlig). Reglen
 
 </details>
 
-### Opplæring i bedrift (481)
+### Opplæring i bedrift (483)
 
 Faget brukes bare i programområder med opplæring i bedrift (læretid, fagprøve). Det gir ingen undervisning med årsramme på skolen.
 
@@ -459,7 +462,7 @@ Faget brukes bare i programområder med opplæring i bedrift (læretid, fagprøv
 - BETV107 Armering
 - BETV108 Betongteknologi og utstøping
 - BFB3004 Brannforebyggerfaget – særløp
-- BFB3103 Brannforebyggerfaget- skriftlig
+- BFB3103 Brannforebyggerfaget, skriftlig
 - BIP3001 Bilpleiefaget
 - BIP3103 Bilpleiefaget, skriftlig
 - BKF3004 Bøkkerfaget
@@ -473,7 +476,7 @@ Faget brukes bare i programområder med opplæring i bedrift (læretid, fagprøv
 - BLD3004 Blomsterdekoratørfaget
 - BLD3103 Blomsterdekoratørfaget, skriftlig
 - BLDV100 Kommunikasjon og kundeveiledning
-- BLDV101 Idè og produktutvikling
+- BLDV101 Idé og produktutvikling
 - BLDV102 Materialkunnskap og yrkesidentitet
 - BLDV103 Blomsterdekorering og håndverksferdigheter
 - BLDV104 Økonomi og arbeidsliv
@@ -863,6 +866,8 @@ Faget brukes bare i programområder med opplæring i bedrift (læretid, fagprøv
 - TED3103 Tekstilduodjifaget, skriftlig
 - TEL3004 Telekommunikasjonsmontørfaget
 - TEL3103 Telekommunikasjonsmontørfaget, skriftlig
+- TFU3001 Tårn- og fasadeurmakerfaget
+- TFU3103 Tårn- og fasadeurmakerfaget, skriftlig
 - TKS3004 Taksidermistfaget - særløp
 - TKS3103 Taksidermistfaget, skriftlig
 - TLM3001 Truck- og liftmekanikerfaget
