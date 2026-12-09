@@ -1,12 +1,12 @@
 # Tilbudsstrukturen i videregående
 
-Generert av `npm run tilbud:rapport` fra Grep (hentet 2026-10-08) og Udir-1-2026 «Fag- og timefordeling og tilbudsstruktur» for skoleåret 2026–2027 (hentet 2026-10-01). Ikke rediger for hånd. Se avgjørelse 024.
+Generert av `npm run tilbud:rapport` fra Grep (hentet 2026-12-09) og Udir-1-2026 «Fag- og timefordeling og tilbudsstruktur» for skoleåret 2026–2027 (hentet 2026-10-01). Ikke rediger for hånd. Se avgjørelse 024.
 
 **Slik leser du den.** Hvert programområde (tilbud) viser linjene i den ordinære kolonnen i rundskrivet med timer (60 minutter) og fagkodene fra Grep. Felles programfag står hvert for seg med timetallet i Grep i parentes. «Velg én» betyr at eleven velger ett av fagene (f.eks. 1P eller 1T). Vurderingskoder (muntlig, tverrfaglig eksamen) har ikke timer, men hører til samme læreplan. Yrkesfaglig fordypning er obligatorisk; den anbefalte koden er den med samme timetall som trinnet. Plasser for fordypning og valgfrie programfag viser antall fag og hvor mange fag som kan velges. Alternativer er fag for særskilte grupper (samisk, tegnspråk, grunnleggende norsk, styrket opplæring …) som kan erstatte et fag, men ikke er det vanlige tilbudet. Tilpassede ordninger er de andre kolonnene i rundskrivet. Årsrammen er fra koblingen til vedlegg 1 i SFS 2213 (* = stjernemerket), se [KOBLING.md](KOBLING.md). Lenkene til Vilbli viser skolene og lærebedriftene som tilbyr hvert tilbud (avgjørelse 027). ✓ betyr at summen stemmer med «Totalt omfang» i rundskrivet.
 
 ## Sammendrag
 
-- 16 utdanningsprogram, 323 programområder: 134 i skole og 189 i bedrift. 32 er varianter for særskilte skoler.
+- 16 utdanningsprogram, 324 programområder: 134 i skole og 190 i bedrift. 32 er varianter for særskilte skoler.
 - 133 av 134 programområder i skole har tabell i rundskrivet. Summen stemmer for 133 av dem.
 - 6 ulike avvik i 34 programområder (se under).
 
@@ -27,11 +27,14 @@ Kontrollen av hver kolonne i rundskrivet fant disse. De påvirker ikke tilbudene
 
 ### Løpene i Grep, VIGO og utdanning.no
 
-648 koblinger mellom programområdene i Grep står i minst én av kildene, og alle vises i appen. 581 har ingen kilde som er uenig. Hver kilde teller bare der den beskriver løpet (se avgjørelse 052 og 070). Uenigheter som er nye siden forrige uke, kommer i kontrollsaken.
+651 koblinger mellom programområdene i Grep står i minst én av kildene, og alle vises i appen. 581 har ingen kilde som er uenig. Hver kilde teller bare der den beskriver løpet (se avgjørelse 052 og 070). Uenigheter som er nye siden forrige uke, kommer i kontrollsaken.
 
-Står bare i Grep, ikke i VIGO og utdanning.no (59):
+Står bare i Grep, ikke i VIGO og utdanning.no (62):
 
 - Klima, energi og miljøteknikk (BAKEM2) → Rørleggerfaget (BARLF3) · vist i appen, merket
+- Håndverk, design og produktutvikling (DTDTH1) → Tårn- og fasadeurmakerfaget (DTTFU3) · vist i appen, merket
+- Datateknologi og elektronikk (ELDEL2) → Låsesmedfaget (ELLSM3) · vist i appen, merket
+- Elenergi og ekom (ELELE2) → Låsesmedfaget (ELLSM3) · vist i appen, merket
 - Fiske og fangst (NAFFA2) → Sjømatproduksjon (RMSMP3) · vist i appen, merket
 - Naturbruk (NANAB1) → Byggdrifterfaget (BABDR3) · vist i appen, merket
 - Restaurant- og matfag (RMRMF1) → Fiske og fangst (NAFFA2) · vist i appen, merket
@@ -172,7 +175,7 @@ Vilbli: [skoler og lærebedrifter](https://www.vilbli.no/nb/nb/no/idrettsfag/pro
 | Geografi | 56 | GEO1003 Geografi | 554 |
 | Historie | 56 | HIS1009 Historie vg2 studieforberedende utdanningsprogram | 554 |
 | Felles programfag fra eget utdanningsprogram | 336 | IDR2021 Idrett og samfunn vg2 (56)<br>IDR2026 Treningslære 1 (84)<br>196 timer fra fag som går over flere trinn i Grep: IDR2018 Aktivitetslære 1 (140), IDR2019 Aktivitetslære 2 (140), IDR2020 Aktivitetslære 3 (140), IDR2023 Treningsledelse 1 (56), IDR2024 Treningsledelse 2 (112)<br>uten rekkefølge i VIGO: IDR2018, IDR2019, IDR2020, IDR2023, IDR2024 | 525 |
-| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 240 programfag |  |
+| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 242 programfag |  |
 | **Sum** | **980** | Rundskrivet: 980 | |
 
 Alternativer for særskilte grupper: Norsk: 15 koder, f.eks. NOR1052 Grunnleggende norsk for språklige minoriteter, nivå 1, vg2 studieforberedende utdanningsprogram, NOR1056 Grunnleggende norsk for språklige minoriteter, nivå 2, vg2 studieforberedende utdanningsprogram; Samfunnskunnskap: SAK1002 Samfunnskunnskap, samisk plan; Geografi: GEO1004 Geografi, samisk plan; Historie: HIS1012 Historie, samisk plan, vg2 studieforberedende utdanningsprogram; andre fellesfag: 24 koder, f.eks. ENG3002 Engelsk, styrket opplæring, vg2, KEF1006 Kvensk som andrespråk, vg2 studieforberedende utdanningsprogram, skriftlig.
@@ -194,7 +197,7 @@ Vilbli: [skoler og lærebedrifter](https://www.vilbli.no/nb/nb/no/idrettsfag/pro
 | Norsk | 168 | NOR1267 Norsk hovedmål, vg3 studieforberedende utdanningsprogram, skriftlig<br>vurdering: NOR1268 Norsk sidemål, vg3 studieforberedende utdanningsprogram, skriftlig, NOR1269 Norsk, vg3 studieforberedende utdanningsprogram, muntlig | 466.5* |
 | Historie | 113 | HIS1010 Historie Vg3 studieforberedende utdanningsprogram | 554 |
 | Felles programfag fra eget utdanningsprogram | 476 | IDR2022 Idrett og samfunn Vg3 (84)<br>IDR2027 Treningslære 2 (140)<br>252 timer fra fag som går over flere trinn i Grep: IDR2018 Aktivitetslære 1 (140), IDR2019 Aktivitetslære 2 (140), IDR2020 Aktivitetslære 3 (140), IDR2023 Treningsledelse 1 (56), IDR2024 Treningsledelse 2 (112)<br>uten rekkefølge i VIGO: IDR2018, IDR2019, IDR2020, IDR2023, IDR2024 | 525 |
-| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 239 programfag |  |
+| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 240 programfag |  |
 | **Sum** | **981** | Rundskrivet: 981 | |
 
 Alternativer for særskilte grupper: Religion og etikk: KRI1037 Religion og etikk for katolske skoler, REL1004 Religion og etikk, samisk plan; Norsk: 15 koder, f.eks. NOR1053 Grunnleggende norsk for språklige minoriteter, nivå 1, vg3 studieforberedende utdanningsprogram, NOR1057 Grunnleggende norsk for språklige minoriteter, nivå 2, vg3 studieforberedende utdanningsprogram; Historie: HIS1013 Historie, samisk plan, Vg3 studieforberedende utdanningsprogram; andre fellesfag: 56 koder, f.eks. ENG3003 Engelsk, styrket opplæring, vg3, FSP6156 Fransk I+II.
@@ -247,7 +250,7 @@ Vilbli: [skoler og lærebedrifter](https://www.vilbli.no/nb/nb/no/kunst-design-o
 | Historie | 56 | HIS1009 Historie vg2 studieforberedende utdanningsprogram | 554 |
 | Kroppsøving | 56 | KRO1018 Kroppsøving vg2 | 635 |
 | Felles programfag fra eget programområde | 280 | KDA2008 Kunst og visuelle verkemiddel 2 (140)<br>KDA2011 Design og arkitektur 2 (140) | 525 |
-| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 240 programfag |  |
+| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 242 programfag |  |
 | **Sum** | **980** | Rundskrivet: 980 | |
 
 Alternativer for særskilte grupper: Norsk: 15 koder, f.eks. NOR1052 Grunnleggende norsk for språklige minoriteter, nivå 1, vg2 studieforberedende utdanningsprogram, NOR1056 Grunnleggende norsk for språklige minoriteter, nivå 2, vg2 studieforberedende utdanningsprogram; Samfunnskunnskap: SAK1002 Samfunnskunnskap, samisk plan; Geografi: GEO1004 Geografi, samisk plan; Historie: HIS1012 Historie, samisk plan, vg2 studieforberedende utdanningsprogram; andre fellesfag: 24 koder, f.eks. ENG3002 Engelsk, styrket opplæring, vg2, KEF1006 Kvensk som andrespråk, vg2 studieforberedende utdanningsprogram, skriftlig.
@@ -270,7 +273,7 @@ Vilbli: [skoler og lærebedrifter](https://www.vilbli.no/nb/nb/no/kunst-design-o
 | Historie | 113 | HIS1010 Historie Vg3 studieforberedende utdanningsprogram | 554 |
 | Kroppsøving | 56 | KRO1019 Kroppsøving Vg3 | 635 |
 | Felles programfag fra eget programområde | 280 | KDA2009 Kunst og visuelle virkemidler 3 (140)<br>KDA2012 Design og arkitektur 3 (140) | 525 |
-| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 280 | 2 fag à 140 timer, velges blant 239 programfag |  |
+| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 280 | 2 fag à 140 timer, velges blant 240 programfag |  |
 | **Sum** | **981** | Rundskrivet: 981 | |
 
 Alternativer for særskilte grupper: Religion og etikk: REL1004 Religion og etikk, samisk plan; Norsk: 15 koder, f.eks. NOR1053 Grunnleggende norsk for språklige minoriteter, nivå 1, vg3 studieforberedende utdanningsprogram, NOR1057 Grunnleggende norsk for språklige minoriteter, nivå 2, vg3 studieforberedende utdanningsprogram; Historie: HIS1013 Historie, samisk plan, Vg3 studieforberedende utdanningsprogram; andre fellesfag: 56 koder, f.eks. ENG3003 Engelsk, styrket opplæring, vg3, FSP6156 Fransk I+II.
@@ -331,7 +334,7 @@ Vilbli: [skoler og lærebedrifter](https://www.vilbli.no/nb/nb/no/medier-og-komm
 | Historie | 56 | HIS1009 Historie vg2 studieforberedende utdanningsprogram | 554 |
 | Kroppsøving | 56 | KRO1018 Kroppsøving vg2 | 635 |
 | Felles programfag fra eget programområde | 280 | MOK2009 Mediesamfunnet 2 (140)<br>MOK2013 Medieuttrykk 2 (140) | 554 |
-| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 240 programfag |  |
+| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 242 programfag |  |
 | **Sum** | **980** | Rundskrivet: 980 | |
 
 Alternativer for særskilte grupper: Norsk: 15 koder, f.eks. NOR1052 Grunnleggende norsk for språklige minoriteter, nivå 1, vg2 studieforberedende utdanningsprogram, NOR1056 Grunnleggende norsk for språklige minoriteter, nivå 2, vg2 studieforberedende utdanningsprogram; Samfunnskunnskap: SAK1002 Samfunnskunnskap, samisk plan; Geografi: GEO1004 Geografi, samisk plan; Historie: HIS1012 Historie, samisk plan, vg2 studieforberedende utdanningsprogram; andre fellesfag: 24 koder, f.eks. ENG3002 Engelsk, styrket opplæring, vg2, KEF1006 Kvensk som andrespråk, vg2 studieforberedende utdanningsprogram, skriftlig.
@@ -354,7 +357,7 @@ Vilbli: [skoler og lærebedrifter](https://www.vilbli.no/nb/nb/no/medier-og-komm
 | Historie | 113 | HIS1010 Historie Vg3 studieforberedende utdanningsprogram | 554 |
 | Kroppsøving | 56 | KRO1019 Kroppsøving Vg3 | 635 |
 | Felles programfag fra eget programområde | 280 | MOK2010 Mediesamfunnet 3 (140)<br>MOK2014 Medieuttrykk 3 (140)<br>vurdering: MOK2011 Mediesamfunnet 3, praktisk | 525 |
-| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 280 | 2 fag à 140 timer, velges blant 239 programfag |  |
+| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 280 | 2 fag à 140 timer, velges blant 240 programfag |  |
 | **Sum** | **981** | Rundskrivet: 981 | |
 
 Alternativer for særskilte grupper: Religion og etikk: REL1004 Religion og etikk, samisk plan; Norsk: 15 koder, f.eks. NOR1053 Grunnleggende norsk for språklige minoriteter, nivå 1, vg3 studieforberedende utdanningsprogram, NOR1057 Grunnleggende norsk for språklige minoriteter, nivå 2, vg3 studieforberedende utdanningsprogram; Historie: HIS1013 Historie, samisk plan, Vg3 studieforberedende utdanningsprogram; andre fellesfag: 56 koder, f.eks. ENG3003 Engelsk, styrket opplæring, vg3, FSP6156 Fransk I+II.
@@ -414,7 +417,7 @@ Vilbli: [skoler og lærebedrifter](https://www.vilbli.no/nb/nb/no/musikk-dans-og
 | Geografi | 56 | GEO1003 Geografi | 554 |
 | Historie | 56 | HIS1009 Historie vg2 studieforberedende utdanningsprogram | 554 |
 | Felles programfag fra eget programområde | 336 | 336 timer fra fag som går over flere trinn i Grep: DAN2010 Grunntrening i dans 1 (56), DAN2011 Grunntrening i dans 2 (56), DAN2012 Scenisk dans 1 (140), DAN2013 Scenisk dans 2 (140), DAN2014 Scenisk dans 3 (140), DAN2015 Dans i perspektiv 1 (140), DAN2017 Dans i perspektiv 2 (140)<br>rekkefølge (VIGO): DAN2010 → DAN2011; DAN2012 → DAN2013 → DAN2014; DAN2015 → DAN2017<br>vurdering: DAN2016 Dans i perspektiv 1, muntlig-praktisk, DAN2018 Dans i perspektiv 2, muntlig-praktisk | 525 |
-| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 240 programfag |  |
+| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 242 programfag |  |
 | **Sum** | **980** | Rundskrivet: 980 | |
 
 Alternativer for særskilte grupper: Norsk: 15 koder, f.eks. NOR1052 Grunnleggende norsk for språklige minoriteter, nivå 1, vg2 studieforberedende utdanningsprogram, NOR1056 Grunnleggende norsk for språklige minoriteter, nivå 2, vg2 studieforberedende utdanningsprogram; Samfunnskunnskap: SAK1002 Samfunnskunnskap, samisk plan; Geografi: GEO1004 Geografi, samisk plan; Historie: HIS1012 Historie, samisk plan, vg2 studieforberedende utdanningsprogram; andre fellesfag: 24 koder, f.eks. ENG3002 Engelsk, styrket opplæring, vg2, KEF1006 Kvensk som andrespråk, vg2 studieforberedende utdanningsprogram, skriftlig.
@@ -436,7 +439,7 @@ Vilbli: [skoler og lærebedrifter](https://www.vilbli.no/nb/nb/no/musikk-dans-og
 | Norsk | 168 | NOR1267 Norsk hovedmål, vg3 studieforberedende utdanningsprogram, skriftlig<br>vurdering: NOR1268 Norsk sidemål, vg3 studieforberedende utdanningsprogram, skriftlig, NOR1269 Norsk, vg3 studieforberedende utdanningsprogram, muntlig | 466.5* |
 | Historie | 113 | HIS1010 Historie Vg3 studieforberedende utdanningsprogram | 554 |
 | Felles programfag fra eget programområde | 476 | 476 timer fra fag som går over flere trinn i Grep: DAN2010 Grunntrening i dans 1 (56), DAN2011 Grunntrening i dans 2 (56), DAN2012 Scenisk dans 1 (140), DAN2013 Scenisk dans 2 (140), DAN2014 Scenisk dans 3 (140), DAN2015 Dans i perspektiv 1 (140), DAN2017 Dans i perspektiv 2 (140)<br>rekkefølge (VIGO): DAN2010 → DAN2011; DAN2012 → DAN2013 → DAN2014; DAN2015 → DAN2017<br>vurdering: DAN2016 Dans i perspektiv 1, muntlig-praktisk, DAN2018 Dans i perspektiv 2, muntlig-praktisk | 525 |
-| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 239 programfag |  |
+| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 240 programfag |  |
 | **Sum** | **981** | Rundskrivet: 981 | |
 
 Alternativer for særskilte grupper: Religion og etikk: REL1004 Religion og etikk, samisk plan; Norsk: 15 koder, f.eks. NOR1053 Grunnleggende norsk for språklige minoriteter, nivå 1, vg3 studieforberedende utdanningsprogram, NOR1057 Grunnleggende norsk for språklige minoriteter, nivå 2, vg3 studieforberedende utdanningsprogram; Historie: HIS1013 Historie, samisk plan, Vg3 studieforberedende utdanningsprogram; andre fellesfag: 56 koder, f.eks. ENG3003 Engelsk, styrket opplæring, vg3, FSP6156 Fransk I+II.
@@ -462,7 +465,7 @@ Vilbli: [skoler og lærebedrifter](https://www.vilbli.no/nb/nb/no/musikk-dans-og
 | Geografi | 56 | GEO1003 Geografi | 554 |
 | Historie | 56 | HIS1009 Historie vg2 studieforberedende utdanningsprogram | 554 |
 | Felles programfag fra eget programområde | 336 | 336 timer fra fag som går over flere trinn i Grep: DRA2010 Teater og bevegelse 1 (56), DRA2011 Teater og bevegelse 2 (56), DRA2012 Teaterproduksjon 1 (140), DRA2013 Teaterproduksjon 2 (140), DRA2014 Teater i perspektiv 1 (140), DRA2016 Teater i perspektiv 2 (140), DRA2018 Drama og samfunn (140)<br>rekkefølge (VIGO): DRA2010 → DRA2011; DRA2012 → DRA2013; DRA2014 → DRA2016<br>uten rekkefølge i VIGO: DRA2018<br>vurdering: DRA2015 Teater i perspektiv 1, muntlig-praktisk, DRA2017 Teater i perspektiv 2, muntlig-praktisk | 525 |
-| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 240 programfag |  |
+| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 242 programfag |  |
 | **Sum** | **980** | Rundskrivet: 980 | |
 
 Alternativer for særskilte grupper: Norsk: 15 koder, f.eks. NOR1052 Grunnleggende norsk for språklige minoriteter, nivå 1, vg2 studieforberedende utdanningsprogram, NOR1056 Grunnleggende norsk for språklige minoriteter, nivå 2, vg2 studieforberedende utdanningsprogram; Samfunnskunnskap: SAK1002 Samfunnskunnskap, samisk plan; Geografi: GEO1004 Geografi, samisk plan; Historie: HIS1012 Historie, samisk plan, vg2 studieforberedende utdanningsprogram; andre fellesfag: 24 koder, f.eks. ENG3002 Engelsk, styrket opplæring, vg2, KEF1006 Kvensk som andrespråk, vg2 studieforberedende utdanningsprogram, skriftlig.
@@ -484,7 +487,7 @@ Vilbli: [skoler og lærebedrifter](https://www.vilbli.no/nb/nb/no/musikk-dans-og
 | Norsk | 168 | NOR1267 Norsk hovedmål, vg3 studieforberedende utdanningsprogram, skriftlig<br>vurdering: NOR1268 Norsk sidemål, vg3 studieforberedende utdanningsprogram, skriftlig, NOR1269 Norsk, vg3 studieforberedende utdanningsprogram, muntlig | 466.5* |
 | Historie | 113 | HIS1010 Historie Vg3 studieforberedende utdanningsprogram | 554 |
 | Felles programfag fra eget programområde | 476 | 476 timer fra fag som går over flere trinn i Grep: DRA2010 Teater og bevegelse 1 (56), DRA2011 Teater og bevegelse 2 (56), DRA2012 Teaterproduksjon 1 (140), DRA2013 Teaterproduksjon 2 (140), DRA2014 Teater i perspektiv 1 (140), DRA2016 Teater i perspektiv 2 (140), DRA2018 Drama og samfunn (140)<br>rekkefølge (VIGO): DRA2010 → DRA2011; DRA2012 → DRA2013; DRA2014 → DRA2016<br>uten rekkefølge i VIGO: DRA2018<br>vurdering: DRA2015 Teater i perspektiv 1, muntlig-praktisk, DRA2017 Teater i perspektiv 2, muntlig-praktisk | 525 |
-| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 239 programfag |  |
+| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 240 programfag |  |
 | **Sum** | **981** | Rundskrivet: 981 | |
 
 Alternativer for særskilte grupper: Religion og etikk: REL1004 Religion og etikk, samisk plan; Norsk: 15 koder, f.eks. NOR1053 Grunnleggende norsk for språklige minoriteter, nivå 1, vg3 studieforberedende utdanningsprogram, NOR1057 Grunnleggende norsk for språklige minoriteter, nivå 2, vg3 studieforberedende utdanningsprogram; Historie: HIS1013 Historie, samisk plan, Vg3 studieforberedende utdanningsprogram; andre fellesfag: 56 koder, f.eks. ENG3003 Engelsk, styrket opplæring, vg3, FSP6156 Fransk I+II.
@@ -510,7 +513,7 @@ Vilbli: [skoler og lærebedrifter](https://www.vilbli.no/nb/nb/no/musikk-dans-og
 | Geografi | 56 | GEO1003 Geografi | 554 |
 | Historie | 56 | HIS1009 Historie vg2 studieforberedende utdanningsprogram | 554 |
 | Felles programfag fra eget programområde | 336 | 336 timer fra fag som går over flere trinn i Grep: MUS2010 Ergonomi og bevegelse 1 (56), MUS2011 Ergonomi og bevegelse 2 (56), MUS2012 Instrument, kor, samspill 1 (140), MUS2013 Instrument, kor, samspill 2 (140), MUS2014 Musikk i perspektiv 1 (140), MUS2016 Musikk i perspektiv 2 (140), MUS2018 Instruksjon og ledelse (140)<br>rekkefølge (VIGO): MUS2010 → MUS2011; MUS2012 → MUS2013; MUS2014 → MUS2016<br>uten rekkefølge i VIGO: MUS2018<br>vurdering: MUS2015 Musikk i perspektiv, muntlig, MUS2017 Musikk i perspektiv 2, muntlig | 525 |
-| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 240 programfag |  |
+| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 242 programfag |  |
 | **Sum** | **980** | Rundskrivet: 980 | |
 
 Alternativer for særskilte grupper: Norsk: 15 koder, f.eks. NOR1052 Grunnleggende norsk for språklige minoriteter, nivå 1, vg2 studieforberedende utdanningsprogram, NOR1056 Grunnleggende norsk for språklige minoriteter, nivå 2, vg2 studieforberedende utdanningsprogram; Samfunnskunnskap: SAK1002 Samfunnskunnskap, samisk plan; Geografi: GEO1004 Geografi, samisk plan; Historie: HIS1012 Historie, samisk plan, vg2 studieforberedende utdanningsprogram; andre fellesfag: 24 koder, f.eks. ENG3002 Engelsk, styrket opplæring, vg2, KEF1006 Kvensk som andrespråk, vg2 studieforberedende utdanningsprogram, skriftlig.
@@ -532,7 +535,7 @@ Vilbli: [skoler og lærebedrifter](https://www.vilbli.no/nb/nb/no/musikk-dans-og
 | Norsk | 168 | NOR1267 Norsk hovedmål, vg3 studieforberedende utdanningsprogram, skriftlig<br>vurdering: NOR1268 Norsk sidemål, vg3 studieforberedende utdanningsprogram, skriftlig, NOR1269 Norsk, vg3 studieforberedende utdanningsprogram, muntlig | 466.5* |
 | Historie | 113 | HIS1010 Historie Vg3 studieforberedende utdanningsprogram | 554 |
 | Felles programfag fra eget programområde | 476 | 476 timer fra fag som går over flere trinn i Grep: MUS2010 Ergonomi og bevegelse 1 (56), MUS2011 Ergonomi og bevegelse 2 (56), MUS2012 Instrument, kor, samspill 1 (140), MUS2013 Instrument, kor, samspill 2 (140), MUS2014 Musikk i perspektiv 1 (140), MUS2016 Musikk i perspektiv 2 (140), MUS2018 Instruksjon og ledelse (140)<br>rekkefølge (VIGO): MUS2010 → MUS2011; MUS2012 → MUS2013; MUS2014 → MUS2016<br>uten rekkefølge i VIGO: MUS2018<br>vurdering: MUS2015 Musikk i perspektiv, muntlig, MUS2017 Musikk i perspektiv 2, muntlig | 525 |
-| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 239 programfag |  |
+| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 240 programfag |  |
 | **Sum** | **981** | Rundskrivet: 981 | |
 
 Alternativer for særskilte grupper: Religion og etikk: REL1004 Religion og etikk, samisk plan; Norsk: 15 koder, f.eks. NOR1053 Grunnleggende norsk for språklige minoriteter, nivå 1, vg3 studieforberedende utdanningsprogram, NOR1057 Grunnleggende norsk for språklige minoriteter, nivå 2, vg3 studieforberedende utdanningsprogram; Historie: HIS1013 Historie, samisk plan, Vg3 studieforberedende utdanningsprogram; andre fellesfag: 56 koder, f.eks. ENG3003 Engelsk, styrket opplæring, vg3, FSP6156 Fransk I+II.
@@ -600,7 +603,7 @@ Vilbli: [skoler og lærebedrifter](https://www.vilbli.no/nb/nb/no/studiespesiali
 | Historie | 56 | HIS1009 Historie vg2 studieforberedende utdanningsprogram | 554 |
 | Kroppsøving | 56 | KRO1018 Kroppsøving vg2 | 635 |
 | Programfag fra eget programområde (fordypning) | 280 | 2 fag à 140 timer, velges blant 24 programfag |  |
-| Programfag fra studieforb. utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 240 programfag |  |
+| Programfag fra studieforb. utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 242 programfag |  |
 | **Sum** | **840** | Rundskrivet: 840 | |
 
 Alternativer for særskilte grupper: Norsk: 15 koder, f.eks. NOR1052 Grunnleggende norsk for språklige minoriteter, nivå 1, vg2 studieforberedende utdanningsprogram, NOR1056 Grunnleggende norsk for språklige minoriteter, nivå 2, vg2 studieforberedende utdanningsprogram; Historie: HIS1012 Historie, samisk plan, vg2 studieforberedende utdanningsprogram; andre fellesfag: 24 koder, f.eks. ENG3002 Engelsk, styrket opplæring, vg2, KEF1006 Kvensk som andrespråk, vg2 studieforberedende utdanningsprogram, skriftlig.
@@ -623,7 +626,7 @@ Vilbli: [skoler og lærebedrifter](https://www.vilbli.no/nb/nb/no/studiespesiali
 | Historie | 113 | HIS1010 Historie Vg3 studieforberedende utdanningsprogram | 554 |
 | Kroppsøving | 56 | KRO1019 Kroppsøving Vg3 | 635 |
 | Programfag fra eget programområde (fordypning) | 280 | 2 fag à 140 timer, velges blant 22 programfag |  |
-| Programfag fra studieforb. utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 239 programfag |  |
+| Programfag fra studieforb. utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 240 programfag |  |
 | **Sum** | **841** | Rundskrivet: 841 | |
 
 Alternativer for særskilte grupper: Religion og etikk: KRI1037 Religion og etikk for katolske skoler, REL1004 Religion og etikk, samisk plan; Norsk: 15 koder, f.eks. NOR1053 Grunnleggende norsk for språklige minoriteter, nivå 1, vg3 studieforberedende utdanningsprogram, NOR1057 Grunnleggende norsk for språklige minoriteter, nivå 2, vg3 studieforberedende utdanningsprogram; Historie: HIS1013 Historie, samisk plan, Vg3 studieforberedende utdanningsprogram; andre fellesfag: 56 koder, f.eks. ENG3003 Engelsk, styrket opplæring, vg3, FSP6156 Fransk I+II.
@@ -647,8 +650,8 @@ Vilbli: [skoler og lærebedrifter](https://www.vilbli.no/nb/nb/no/studiespesiali
 | Fremmedspråk | 112 | velg én av 113: FSP6139 Finsk I, FSP6142 Finsk II, FSP6149 Fransk I …<br>vurdering: 100 koder | 496 |
 | Historie | 56 | HIS1009 Historie vg2 studieforberedende utdanningsprogram | 554 |
 | Kroppsøving | 56 | KRO1018 Kroppsøving vg2 | 635 |
-| Programfag fra eget programområde (fordypning) | 280 | 2 fag à 140 timer, velges blant 190 programfag |  |
-| Programfag fra studieforb. utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 240 programfag |  |
+| Programfag fra eget programområde (fordypning) | 280 | 2 fag à 140 timer, velges blant 192 programfag |  |
+| Programfag fra studieforb. utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 242 programfag |  |
 | **Sum** | **840** | Rundskrivet: 840 | |
 
 Alternativer for særskilte grupper: Norsk: 15 koder, f.eks. NOR1052 Grunnleggende norsk for språklige minoriteter, nivå 1, vg2 studieforberedende utdanningsprogram, NOR1056 Grunnleggende norsk for språklige minoriteter, nivå 2, vg2 studieforberedende utdanningsprogram; Historie: HIS1012 Historie, samisk plan, vg2 studieforberedende utdanningsprogram; andre fellesfag: 24 koder, f.eks. ENG3002 Engelsk, styrket opplæring, vg2, KEF1006 Kvensk som andrespråk, vg2 studieforberedende utdanningsprogram, skriftlig.
@@ -670,8 +673,8 @@ Vilbli: [skoler og lærebedrifter](https://www.vilbli.no/nb/nb/no/studiespesiali
 | Norsk | 168 | NOR1267 Norsk hovedmål, vg3 studieforberedende utdanningsprogram, skriftlig<br>vurdering: NOR1268 Norsk sidemål, vg3 studieforberedende utdanningsprogram, skriftlig, NOR1269 Norsk, vg3 studieforberedende utdanningsprogram, muntlig | 466.5* |
 | Historie | 113 | HIS1010 Historie Vg3 studieforberedende utdanningsprogram | 554 |
 | Kroppsøving | 56 | KRO1019 Kroppsøving Vg3 | 635 |
-| Programfag fra eget programområde (fordypning) | 280 | 2 fag à 140 timer, velges blant 188 programfag |  |
-| Programfag fra studieforb. utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 239 programfag |  |
+| Programfag fra eget programområde (fordypning) | 280 | 2 fag à 140 timer, velges blant 189 programfag |  |
+| Programfag fra studieforb. utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 240 programfag |  |
 | **Sum** | **841** | Rundskrivet: 841 | |
 
 Alternativer for særskilte grupper: Religion og etikk: KRI1037 Religion og etikk for katolske skoler, REL1004 Religion og etikk, samisk plan; Norsk: 15 koder, f.eks. NOR1053 Grunnleggende norsk for språklige minoriteter, nivå 1, vg3 studieforberedende utdanningsprogram, NOR1057 Grunnleggende norsk for språklige minoriteter, nivå 2, vg3 studieforberedende utdanningsprogram; Historie: HIS1013 Historie, samisk plan, Vg3 studieforberedende utdanningsprogram; andre fellesfag: 56 koder, f.eks. ENG3003 Engelsk, styrket opplæring, vg3, FSP6156 Fransk I+II.
@@ -737,7 +740,7 @@ Kryssløp til: Trearbeid (DTDTR2), Gipsmakerfaget (DTGIP3).
 Lærefag etter Bygg- og anleggsteknikk (BABAT1):
 
 - Byggdrifterfaget (BABDR3): BDR3004 Byggdrifterfaget - særløp, BDR3103 Byggdrifterfaget, skriftlig · [Vilbli](https://www.vilbli.no/nb/nb/no/bygg-og-anleggsteknikk/program/v.ba/v.babdr3----/p5)
-- Brannforebygger (BABFB3): BFB3004 Brannforebyggerfaget – særløp, BFB3103 Brannforebyggerfaget- skriftlig · [Vilbli](https://www.vilbli.no/nb/nb/no/bygg-og-anleggsteknikk/program/v.ba/v.babfb3----/p5)
+- Brannforebygger (BABFB3): BFB3004 Brannforebyggerfaget – særløp, BFB3103 Brannforebyggerfaget, skriftlig · [Vilbli](https://www.vilbli.no/nb/nb/no/bygg-og-anleggsteknikk/program/v.ba/v.babfb3----/p5)
 - Byggmontasjefaget (BABYM3): BYM3001 Byggmontasjefaget – særløp, BYM3103 Byggmontasjefaget - skriftlig · [Vilbli](https://www.vilbli.no/nb/nb/no/bygg-og-anleggsteknikk/program/v.ba/v.babym3----/p5)
 - Glassfaget (BAGLA3): GLA3004 Glassfaget - særløp, GLA3103 Glassfaget, skriftlig · [Vilbli](https://www.vilbli.no/nb/nb/no/bygg-og-anleggsteknikk/program/v.ba/v.bagla3----/p5)
 - Renholdsoperatørfaget (BAROF3): 6 koder, f.eks. ROF3004 Renholdsoperatørfaget - særløp, ROF3103 Renholdsoperatørfaget - skriftlig · [Vilbli](https://www.vilbli.no/nb/nb/no/bygg-og-anleggsteknikk/program/v.ba/v.barof3----/p5)
@@ -1048,7 +1051,7 @@ Påbygging: Vg3 påbygging til generell studiekompetanse for yrkesfaglige utdann
 Lærefag etter Automatisering (ELAUT2):
 
 - Fjernstyrte undervannsoperasjoner (ELFUO3): FUO3004 Fjernstyrte undervannsoperasjoner, FUO3103 Fjernstyrte undervannsoperasjoner · [Vilbli](https://www.vilbli.no/nb/nb/no/elektro-og-datateknologi/program/v.el/v.elfuo3----/p5)
-- Låsesmedfaget (ELLSM3): LSM3004 Låsesmedfaget, LSM3103 Låsesmedfaget, skriftlig · [Vilbli](https://www.vilbli.no/nb/nb/no/elektro-og-datateknologi/program/v.el/v.ellsm3----/p5)
+- Låsesmedfaget (ELLSM3): LSM3004 Låsesmedfaget, LSM3103 Låsesmedfaget, skriftlig (også etter ELDEL2, ELELE2) · [Vilbli](https://www.vilbli.no/nb/nb/no/elektro-og-datateknologi/program/v.el/v.ellsm3----/p5)
 - Tavlemontørfaget (ELTAV3): TAV3004 Tavlemontørfaget, TAV3103 Tavlemontørfaget (også etter ELELE2) · [Vilbli](https://www.vilbli.no/nb/nb/no/elektro-og-datateknologi/program/v.el/v.eltav3----/p5)
 - Viklerfaget (ELVIK3): VIK3004 Viklerfaget, VIK3103 Viklerfaget (også etter ELELE2) · [Vilbli](https://www.vilbli.no/nb/nb/no/elektro-og-datateknologi/program/v.el/v.elvik3----/p5)
 
@@ -1091,6 +1094,7 @@ Påbygging: Vg3 påbygging til generell studiekompetanse for yrkesfaglige utdann
 
 Lærefag etter Datateknologi og elektronikk (ELDEL2):
 
+- Låsesmedfaget (ELLSM3): LSM3004 Låsesmedfaget, LSM3103 Låsesmedfaget, skriftlig (også etter ELAUT2, ELELE2) · [Vilbli](https://www.vilbli.no/nb/nb/no/elektro-og-datateknologi/program/v.el/v.ellsm3----/p5)
 - Optronikerfaget (ELOPT3): OPT3004 Optronikerfaget, OPT3103 Optronikerfaget, skriftlig · [Vilbli](https://www.vilbli.no/nb/nb/no/elektro-og-datateknologi/program/v.el/v.elopt3----/p5)
 - Produksjonselektronikerfaget (ELPRO3): PRO3004 Produksjonselektronikerfaget, PRO3103 Produksjonselektronikerfaget, skriftlig · [Vilbli](https://www.vilbli.no/nb/nb/no/elektro-og-datateknologi/program/v.el/v.elpro3----/p5)
 - Telekommunikasjonsmontørfaget (ELTEL3): ELE2102 Elenergi og ekom, TEL3004 Telekommunikasjonsmontørfaget, TEL3103 Telekommunikasjonsmontørfaget, skriftlig (også etter ELELE2) · [Vilbli](https://www.vilbli.no/nb/nb/no/elektro-og-datateknologi/program/v.el/v.eltel3----/p5)
@@ -1192,6 +1196,7 @@ Lærefag etter Elenergi og ekom (ELELE2):
 - Energioperatørfaget (ELEOP3): ELE2102 Elenergi og ekom, EOP3004 Energioperatørfaget, EOP3103 Energioperatørfaget, skriftlig · [Vilbli](https://www.vilbli.no/nb/nb/no/elektro-og-datateknologi/program/v.el/v.eleop3----/p5)
 - Elektroreparatørfaget (ELERF3): ERF3004 Elektroreparatørfaget, ERF3103 Elektroreparatørfaget · [Vilbli](https://www.vilbli.no/nb/nb/no/elektro-og-datateknologi/program/v.el/v.elerf3----/p5)
 - Heismontørfaget (ELHEI3): ELE2102 Elenergi og ekom, HEI3004 Heismontørfaget, HEI3103 Heismontørfaget, skriftlig · [Vilbli](https://www.vilbli.no/nb/nb/no/elektro-og-datateknologi/program/v.el/v.elhei3----/p5)
+- Låsesmedfaget (ELLSM3): LSM3004 Låsesmedfaget, LSM3103 Låsesmedfaget, skriftlig (også etter ELAUT2, ELDEL2) · [Vilbli](https://www.vilbli.no/nb/nb/no/elektro-og-datateknologi/program/v.el/v.ellsm3----/p5)
 - Signalmontørfaget (ELSIG3): ELE2102 Elenergi og ekom, SIG3004 Signalmontørfaget, SIG3103 Signalmontørfaget, skriftlig · [Vilbli](https://www.vilbli.no/nb/nb/no/elektro-og-datateknologi/program/v.el/v.elsig3----/p5)
 - Tavlemontørfaget (ELTAV3): TAV3004 Tavlemontørfaget, TAV3103 Tavlemontørfaget (også etter ELAUT2) · [Vilbli](https://www.vilbli.no/nb/nb/no/elektro-og-datateknologi/program/v.el/v.eltav3----/p5)
 - Telekommunikasjonsmontørfaget (ELTEL3): ELE2102 Elenergi og ekom, TEL3004 Telekommunikasjonsmontørfaget, TEL3103 Telekommunikasjonsmontørfaget, skriftlig (også etter ELDEL2) · [Vilbli](https://www.vilbli.no/nb/nb/no/elektro-og-datateknologi/program/v.el/v.eltel3----/p5)
@@ -1790,6 +1795,7 @@ Lærefag etter Håndverk, design og produktutvikling (DTDTH1):
 - Møbeltapetsererfaget (DTMBT3): MBT3004 Møbeltapetsererfaget - særløp, MBT3103 Møbeltapetsererfaget, skriftlig · [Vilbli](https://www.vilbli.no/nb/nb/no/handverk-design-og-produktutvikling/program/v.dt/v.dtmbt3----/p5)
 - Repslagerfaget (DTREP3): REP3004 Repslagerfaget - særløp, REP3103 Repslagerfaget, skriftlig · [Vilbli](https://www.vilbli.no/nb/nb/no/handverk-design-og-produktutvikling/program/v.dt/v.dtrep3----/p5)
 - Seilmakerfaget (DTSEI3): SEI3004 Seilmakerfaget - særløp, SEI3103 Seilmakerfaget, skriftlig · [Vilbli](https://www.vilbli.no/nb/nb/no/handverk-design-og-produktutvikling/program/v.dt/v.dtsei3----/p5)
+- Tårn- og fasadeurmakerfaget (DTTFU3) · [Vilbli](https://www.vilbli.no/nb/nb/no/handverk-design-og-produktutvikling/program/v.dt/v.dttfu3----/p5)
 - Taksidermistfaget (DTTKS3): TKS3004 Taksidermistfaget - særløp, TKS3103 Taksidermistfaget, skriftlig · [Vilbli](https://www.vilbli.no/nb/nb/no/handverk-design-og-produktutvikling/program/v.dt/v.dttks3----/p5)
 
 ##### Vg2 Båtbygger (DTBBF2) · 982 timer ✓
@@ -2186,7 +2192,7 @@ Vilbli: [skoler og lærebedrifter](https://www.vilbli.no/nb/nb/no/naturbruk/prog
 | Historie | 140 | HIS1011 Historie Vg3 påbygging til generell studiekompetanse<br>koder fra påbygging (PBPBY3): programområdet er merket «påbygg» i Grep | 554 |
 | Kroppsøving | 56 | KRO1019 Kroppsøving Vg3 | 635 |
 | Felles programfag fra eget programområde | 140 | NAB3007 Naturforvaltning (140)<br>vurdering: NAB3011 Naturforvaltning, muntlig | 607.5 |
-| Programfag fra eget programområde eller studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 239 programfag |  |
+| Programfag fra eget programområde eller studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 240 programfag |  |
 | **Sum** | **981** | Rundskrivet: 981 | |
 
 Alternativer for særskilte grupper: Norsk: 14 koder, f.eks. NOR1054 Grunnleggende norsk for språklige minoriteter, nivå 1, vg3 påbygging til generell studiekompetanse, NOR1058 Grunnleggende norsk for språklige minoriteter, nivå 2, vg3 påbygging til generell studiekompetanse; Naturfag: NAT1030 Naturfag Vg3 påbygging til generell studiekompetanse, samisk plan; Historie: HIS1014 Historie, samisk plan, Vg3 påbygging til generell studiekompetanse, HIS1015 Historie, Vg3, påbygging til generell studiekompetanse for elever med samisk, kvensk eller finsk som andrespråk; andre fellesfag: 4 koder, f.eks. KEF1010 Kvensk som andrespråk, vg3 påbygging til generell studiekompetanse, skriftlig, KEF1011 Kvensk som andrespråk, vg3 påbygging til generell studiekompetanse, muntlig.
@@ -2952,7 +2958,7 @@ Vilbli: [skoler og lærebedrifter](https://www.vilbli.no/nb/nb/no/bygg-og-anlegg
 | Naturfag | 84 | NAT1018 Naturfag Vg3 påbygging til generell studiekompetanse | 554* |
 | Historie | 140 | HIS1011 Historie Vg3 påbygging til generell studiekompetanse | 554 |
 | Kroppsøving | 56 | KRO1019 Kroppsøving Vg3 | 635 |
-| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 239 programfag |  |
+| Programfag fra studieforberedende utdanningsprogram (valgfritt) | 140 | 1 fag à 140 timer, velges blant 240 programfag |  |
 | **Sum** | **841** | Rundskrivet: 841 | |
 
 Alternativer for særskilte grupper: Norsk: 14 koder, f.eks. NOR1054 Grunnleggende norsk for språklige minoriteter, nivå 1, vg3 påbygging til generell studiekompetanse, NOR1058 Grunnleggende norsk for språklige minoriteter, nivå 2, vg3 påbygging til generell studiekompetanse; Naturfag: NAT1030 Naturfag Vg3 påbygging til generell studiekompetanse, samisk plan; Historie: HIS1014 Historie, samisk plan, Vg3 påbygging til generell studiekompetanse, HIS1015 Historie, Vg3, påbygging til generell studiekompetanse for elever med samisk, kvensk eller finsk som andrespråk; andre fellesfag: 28 koder, f.eks. KEF1010 Kvensk som andrespråk, vg3 påbygging til generell studiekompetanse, skriftlig, KEF1011 Kvensk som andrespråk, vg3 påbygging til generell studiekompetanse, muntlig.
