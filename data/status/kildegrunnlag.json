@@ -71,7 +71,7 @@
     },
     "udir-regbok-programomradekode": {
       "grunnlag": "sha256:64e3131e4a0a21b10f0675536c5e63a7e7b1dab10f964e574fee93a02573683b",
-      "feil_pa_rad": 0
+      "feil_pa_rad": 1
     },
     "udir-yff-forskrift": {
       "grunnlag": "sha256:4dffa26609a0641e398710a171f0b12a0eddc4320d4ece6ac6ccc8806d9b8e79",
@@ -83,11 +83,11 @@
     },
     "udir-regbok-fam": {
       "grunnlag": "sha256:7ef8d225a2641ec70ac31e8cf7099d1accf25d9ff2eb4be2eee0c201070fe4d2",
-      "feil_pa_rad": 0
+      "feil_pa_rad": 1
     },
     "udir-regbok-vmm": {
       "grunnlag": "sha256:e479a309c167d2ae37869406d1eee02aef6b0aa6735b182592e42cc95f86bda3",
-      "feil_pa_rad": 0
+      "feil_pa_rad": 1
     },
     "vigo-kodeverk": {
       "grunnlag": null,
@@ -279,11 +279,11 @@
     },
     "udir-regbok-karakterer": {
       "grunnlag": "sha256:69a0a2343aa5c395f5ccd01b281f9c642e4571e48cc2f001212c958885a4d543",
-      "feil_pa_rad": 0
+      "feil_pa_rad": 1
     },
     "udir-regbok-oversikt": {
       "grunnlag": "sha256:7b745b13d9de13683d1019099cd921d433a2a7d575d681ff4bad6771ec1d0e92",
-      "feil_pa_rad": 0
+      "feil_pa_rad": 1
     },
     "udir-nsr": {
       "grunnlag": null,
@@ -315,7 +315,7 @@
     },
     "statsforvalteren-nyheter": {
       "grunnlag": null,
-      "feil_pa_rad": 5
+      "feil_pa_rad": 6
     },
     "utdanningsnytt-nyheter": {
       "grunnlag": null,

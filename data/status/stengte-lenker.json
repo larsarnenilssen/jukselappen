@@ -1,5 +1,5 @@
 {
-  "sjekket": "2026-11-16",
+  "sjekket": "2026-12-09",
   "nettsteder": [
     {
       "vert": "inschool.zendesk.com",
@@ -18,6 +18,24 @@
         },
         {
           "url": "https://inschool.zendesk.com/hc/no/articles/4417711337105-3-25-Beregning-av-l%C3%B8nn-for-vikartimer",
+          "brukt": [
+            "content/kilder.yaml"
+          ]
+        }
+      ],
+      "stikkprover": 0
+    },
+    {
+      "vert": "v3.api.utdanning.no",
+      "lenker": [
+        {
+          "url": "https://v3.api.utdanning.no/vgs/lop",
+          "brukt": [
+            "content/kilder.yaml"
+          ]
+        },
+        {
+          "url": "https://v3.api.utdanning.no/vgs/programomrade_info",
           "brukt": [
             "content/kilder.yaml"
           ]
