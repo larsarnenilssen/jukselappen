@@ -2,7 +2,7 @@
 
 <!-- Generert av `npm run kontroll:rapport`. Kildesjekken lager den på nytt hver uke. Ikke rediger for hånd. -->
 
-Oppdatert 09.12.2026. Kildesjekken kjørte sist 09.12.2026, verdisjekken 09.12.2026.
+Oppdatert 14.12.2026. Kildesjekken kjørte sist 14.12.2026, verdisjekken 14.12.2026.
 
 Oversikten viser hva som bygger på hver kilde, og hvor langt kontrollen er kommet. «Automatisk sjekk» betyr at sitatet med tallet fortsatt står i kilden. Det er ikke det samme som din kontroll. Se `docs/EIER.md`, punkt 10–12.
 
@@ -30,10 +30,10 @@ Når du har kontrollert noe, skriver du `/godkjent` og id-ene i en kommentar i k
 ## Må ses på
 
 - **SFS 2213 Arbeidstid skole – avtaleteksten gjengitt av Utdanningsforbundet:** ⚠️ endret siden 09.12.2026, ikke gått gjennom
-- **Grep – fag, læreplaner, vurderingsordninger og årstimetall:** ⚠️ endret siden 09.12.2026, ikke gått gjennom
-- **Registreringshåndboken, A03 Programområdekode:** ⚠️ endret siden 26.10.2026, ikke gått gjennom
-- **Registreringshåndboken, B16 FAM-kode og B17 FAM-merknad:** ⚠️ endret siden 26.10.2026, ikke gått gjennom
-- **Registreringshåndboken, B18 VMM-kode og B19 VMM-merknad:** ⚠️ endret siden 26.10.2026, ikke gått gjennom
+- **Grep – fag, læreplaner, vurderingsordninger og årstimetall:** ⚠️ endret siden 14.12.2026, ikke gått gjennom
+- **Registreringshåndboken, A03 Programområdekode:** ⚠️ sjekken feilet (14.12.2026): Fant ikke innholdet (selektor «#maincolpage»). Siden kan ha fått ny struktur.
+- **Registreringshåndboken, B16 FAM-kode og B17 FAM-merknad:** ⚠️ sjekken feilet (14.12.2026): Fant ikke innholdet (selektor «#maincolpage»). Siden kan ha fått ny struktur.
+- **Registreringshåndboken, B18 VMM-kode og B19 VMM-merknad:** ⚠️ sjekken feilet (14.12.2026): Fant ikke innholdet (selektor «#maincolpage»). Siden kan ha fått ny struktur.
 - **VIGO Kodeverksbase – erstattede fag, fag som brukes sammen, fagmerknader, vitnemålsmerknader, status på søkerønsker og grunnlag for inntak:** ⚠️ endret siden 02.11.2026, ikke gått gjennom
 - **utdanning.no – løpene i videregående og skolene med tilbudene sine:** ⚠️ endret siden 19.10.2026, ikke gått gjennom
 - **Utdanningsbeskrivelser og yrkesbeskrivelser fra utdanning.no:** ⚠️ endret siden 26.10.2026, ikke gått gjennom
@@ -46,6 +46,7 @@ Når du har kontrollert noe, skriver du `/godkjent` og id-ene i en kommentar i k
 - **Rundskriv om skolemiljø, kapittel 3 Retten til et trygt og godt skolemiljø:** ⚠️ endret siden 26.10.2026, ikke gått gjennom
 - **Rundskriv om skolemiljø, kapittel 4 Nulltoleranse:** ⚠️ endret siden 26.10.2026, ikke gått gjennom
 - **Rundskriv om skolemiljø, kapittel 5 Skolene skal informere elever og foreldre:** ⚠️ endret siden 26.10.2026, ikke gått gjennom
+- **Elevundersøkelsen i videregående, Udirs statistikkbank:** ⚠️ endret siden 02.11.2026, ikke gått gjennom
 - **Fag- og timefordeling i grunnskolen (Udir-1-2026, vedlegg 1, punkt 2.2):** ⚠️ endret siden 26.10.2026, ikke gått gjennom
 - **Merknader til opplæringsforskrifta, kapittel 4 Inntak til vidaregåande opplæring:** ⚠️ endret siden 09.11.2026, ikke gått gjennom
 - **Merknader til opplæringsforskrifta, kapittel 9 Individuell vurdering:** ⚠️ endret siden 09.11.2026, ikke gått gjennom
@@ -54,12 +55,12 @@ Når du har kontrollert noe, skriver du `/godkjent` og id-ene i en kommentar i k
 - **Merknader til opplæringsforskrifta, kapittel 10 Klage på sluttvurderingar:** ⚠️ endret siden 09.11.2026, ikke gått gjennom
 - **Merknader til opplæringsforskrifta, kapittel 12 Personalet i skolen:** ⚠️ endret siden 09.11.2026, ikke gått gjennom
 - **Veileder om gratisprinsippet i grunnskolen og videregående opplæring:** ⚠️ endret siden 26.10.2026, ikke gått gjennom
-- **Administrere eksamen:** ⚠️ endret siden 09.12.2026, ikke gått gjennom
+- **Administrere eksamen:** ⚠️ endret siden 14.12.2026, ikke gått gjennom
 - **Eksamensdatoer fra udir.no og fylkeskommunene:** ⚠️ endret siden 19.10.2026, ikke gått gjennom
 - **Inntaksdatoer fra fylkeskommunene:** ⚠️ endret siden 02.11.2026, ikke gått gjennom
-- **Registreringshåndboken, B26 Karakterer og andre vurderingsuttrykk:** ⚠️ endret siden 09.11.2026, ikke gått gjennom
-- **Registreringshåndboken, oversikt over alle feltene:** ⚠️ endret siden 09.11.2026, ikke gått gjennom
-- **Nyheter fra Statsforvalteren (RSS per embete):** ⚠️ sjekken feilet (09.12.2026): statsforvalteren-more-og-romsdal: feilet siden 2026-10-16 (https://www.statsforvalteren.no/nn/more-og-romsdal/nyhende/rss?limit=50 svarte 404); statsforvalteren-rogaland: feilet siden 2026-10-16 (https://www.statsforvalteren.no/nn/rogaland/nyhende/rss?limit=50 svarte 404); statsforvalteren-vestland: feilet siden 2026-10-16 (https://www.statsforvalteren.no/nn/vestland/nyhende/rss?limit=50 svarte 404). Appen viser sakene fra før.
+- **Registreringshåndboken, B26 Karakterer og andre vurderingsuttrykk:** ⚠️ sjekken feilet (14.12.2026): Fant ikke innholdet (selektor «#maincolpage»). Siden kan ha fått ny struktur.
+- **Registreringshåndboken, oversikt over alle feltene:** ⚠️ sjekken feilet (14.12.2026): Fant ikke innholdet (selektor «.variabel-container»). Siden kan ha fått ny struktur.
+- **Nyheter fra Statsforvalteren (RSS per embete):** ⚠️ sjekken feilet (14.12.2026): statsforvalteren-more-og-romsdal: feilet siden 2026-10-16 (https://www.statsforvalteren.no/nn/more-og-romsdal/nyhende/rss?limit=50 svarte 404); statsforvalteren-rogaland: feilet siden 2026-10-16 (https://www.statsforvalteren.no/nn/rogaland/nyhende/rss?limit=50 svarte 404); statsforvalteren-vestland: feilet siden 2026-10-16 (https://www.statsforvalteren.no/nn/vestland/nyhende/rss?limit=50 svarte 404). Appen viser sakene fra før.
 
 ## Praksis og tolkninger
 
@@ -95,15 +96,12 @@ Dette bygger appen på uten at det står i kildene. Du bekrefter punktene i kont
 
 ## Nettsteder som ikke kan sjekkes automatisk
 
-Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under. De stenger trolig for automatiske forespørsler, så lenkene dit blir ikke sjekket. Åpne noen av dem av og til. Virker en lenke ikke, si fra til Claude.
+Lenkesjekken 14.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under. De stenger trolig for automatiske forespørsler, så lenkene dit blir ikke sjekket. Åpne noen av dem av og til. Virker en lenke ikke, si fra til Claude.
 
 - **inschool.zendesk.com** (3 lenker)
   - https://inschool.zendesk.com/hc/no/articles/19452863757970 (står i `content/kilder.yaml`)
   - https://inschool.zendesk.com/hc/no/articles/27581133712274-2a-17-Fag-og-timefordeling-Periodebeskjeftigelse-ny-funksjonalitet (står i `content/kilder.yaml`)
   - https://inschool.zendesk.com/hc/no/articles/4417711337105-3-25-Beregning-av-l%C3%B8nn-for-vikartimer (står i `content/kilder.yaml`)
-- **v3.api.utdanning.no** (2 lenker)
-  - https://v3.api.utdanning.no/vgs/lop (står i `content/kilder.yaml`)
-  - https://v3.api.utdanning.no/vgs/programomrade_info (står i `content/kilder.yaml`)
 - **vilbli.no** (8 lenker)
   - https://www.vilbli.no/ (står i `content/inntak/frister.yaml`, `content/inntak/rett-inntak-soknad.yaml`, `content/kilder.yaml`)
   - https://www.vilbli.no/nb/nb/no/aktivitorfaget/program/v.hs/v.hsakt3----/p5 (står i `src/modules/fag/tilbud/vilbli.ts`)
@@ -113,32 +111,32 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### SFS 2213 med vedlegg 1 og protokoll (avtaleteksten)
 
-`ks-sfs2213-avtaletekst` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.kf-infoserie.no/a/h/931fe8f5-8cdf-47ab-a8fb-9e8dba6f8e66/250413?ticketId=be4f9bea-3190-4670-89e2-df98ec83dd5e)
+`ks-sfs2213-avtaletekst` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.kf-infoserie.no/a/h/931fe8f5-8cdf-47ab-a8fb-9e8dba6f8e66/250413?ticketId=be4f9bea-3190-4670-89e2-df98ec83dd5e)
 
 **Regelverdier**
 
 | Verdi | Punkt | Tall | Automatisk sjekk | Din kontroll |
 |---|---|---|---|---|
-| `arsverk_timer` (sfs2213-2026-2027) | 4 | 1687,5 timer | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `arsverk_timer_60_ar` (sfs2213-2026-2027) | 4 | 1650 timer | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `arbeidsaar_tillegg_dager` (sfs2213-2026-2027) | 4 a | 6 dager | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `timer_per_dag` (sfs2213-2026-2027) | 4 a | 7,5 timer | ✅ samsvarer (09.12.2026) | ikke kontrollert |
+| `arsverk_timer` (sfs2213-2026-2027) | 4 | 1687,5 timer | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `arsverk_timer_60_ar` (sfs2213-2026-2027) | 4 | 1650 timer | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `arbeidsaar_tillegg_dager` (sfs2213-2026-2027) | 4 a | 6 dager | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `timer_per_dag` (sfs2213-2026-2027) | 4 a | 7,5 timer | ✅ samsvarer (14.12.2026) | ikke kontrollert |
 | `arbeidsdager_per_uke` (sfs2213-2026-2027) | 5.1 | 5 dager | avledet av andre verdier | ikke kontrollert |
-| `planfestet_timer` (sfs2213-2026-2027) | 5.1 | 1150 timer | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `planfestet_maks_dag` (sfs2213-2026-2027) | 5.1 | 9 timer | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `planfestet_maks_uke` (sfs2213-2026-2027) | 5.1 | 37,5 timer | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `arsramme_funksjon` (sfs2213-2026-2027) | Vedlegg 1 | 607,5 årsrammetimer (60 min) | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `arsramme_funksjon_45` (sfs2213-2026-2027) | Vedlegg 1 | 810 årsrammetimer (45 min) | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `stjernetillegg` (sfs2213-2026-2027) | Vedlegg 1 | 52,5 årsrammetimer (60 min) | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `stjernetillegg_45` (sfs2213-2026-2027) | Vedlegg 1 | 70 årsrammetimer (45 min) | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `stjerne_maks_elever` (sfs2213-2026-2027) | Vedlegg 1 | 15 elever | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `kontaktlaerer_reduksjon` (sfs2213-2026-2027) | 7.3 b | 28,5 årsrammetimer (60 min) | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `livsfase_nyutdannet_prosent` (sfs2213-2026-2027) | 6 | 6 prosent | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `livsfase_57_prosent` (sfs2213-2026-2027) | 6 | 6 prosent | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `livsfase_60_prosent` (sfs2213-2026-2027) | 6 | 12,5 prosent | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `godtgjoring_kontaktlaerer` (sfs2213-2026-2027) | 9.1 | 12000 kroner per år | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `godtgjoring_radgiver` (sfs2213-2026-2027) | 9.1 | 12000 kroner per år | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `arsrammer` (sfs2213-2026-2027) | Vedlegg 1 | tabell, 151 rader | ✅ samsvarer (09.12.2026). Alle 151 radene stemmer. | ikke kontrollert |
+| `planfestet_timer` (sfs2213-2026-2027) | 5.1 | 1150 timer | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `planfestet_maks_dag` (sfs2213-2026-2027) | 5.1 | 9 timer | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `planfestet_maks_uke` (sfs2213-2026-2027) | 5.1 | 37,5 timer | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `arsramme_funksjon` (sfs2213-2026-2027) | Vedlegg 1 | 607,5 årsrammetimer (60 min) | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `arsramme_funksjon_45` (sfs2213-2026-2027) | Vedlegg 1 | 810 årsrammetimer (45 min) | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `stjernetillegg` (sfs2213-2026-2027) | Vedlegg 1 | 52,5 årsrammetimer (60 min) | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `stjernetillegg_45` (sfs2213-2026-2027) | Vedlegg 1 | 70 årsrammetimer (45 min) | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `stjerne_maks_elever` (sfs2213-2026-2027) | Vedlegg 1 | 15 elever | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `kontaktlaerer_reduksjon` (sfs2213-2026-2027) | 7.3 b | 28,5 årsrammetimer (60 min) | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `livsfase_nyutdannet_prosent` (sfs2213-2026-2027) | 6 | 6 prosent | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `livsfase_57_prosent` (sfs2213-2026-2027) | 6 | 6 prosent | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `livsfase_60_prosent` (sfs2213-2026-2027) | 6 | 12,5 prosent | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `godtgjoring_kontaktlaerer` (sfs2213-2026-2027) | 9.1 | 12000 kroner per år | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `godtgjoring_radgiver` (sfs2213-2026-2027) | 9.1 | 12000 kroner per år | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `arsrammer` (sfs2213-2026-2027) | Vedlegg 1 | tabell, 151 rader | ✅ samsvarer (14.12.2026). Alle 151 radene stemmer. | ikke kontrollert |
 
 **Innhold som bygger på kilden**
 
@@ -193,20 +191,20 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Hovedtariffavtalen 1.5.2026–30.4.2028
 
-`ks-hovedtariffavtalen` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.ks.no/globalassets/fagomrader/lonn-og-tariff/tariff-2024/hovedtariffavtalen-2026-2028---interaktiv-til-nettsiden.pdf)
+`ks-hovedtariffavtalen` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.ks.no/globalassets/fagomrader/lonn-og-tariff/tariff-2024/hovedtariffavtalen-2026-2028---interaktiv-til-nettsiden.pdf)
 
 **Regelverdier**
 
 | Verdi | Punkt | Tall | Automatisk sjekk | Din kontroll |
 |---|---|---|---|---|
-| `timelonn_konstant` (hta-2026-2028) | Kap. 1 § 12.4 | 1400 | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `timelonn_arsverk_timer` (hta-2026-2028) | Kap. 1 § 12.4 | 1687,5 timer | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `timelonn_ferie_teller` (hta-2026-2028) | Kap. 1 § 12.4 | 100 | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `timelonn_ferie_nevner` (hta-2026-2028) | Kap. 1 § 12.4 | 112 | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `feriepenger_prosent` (hta-2026-2028) | Kap. 1 § 7.4.2 | 12 prosent | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `feriepenger_prosent_over_60` (hta-2026-2028) | Kap. 1 § 7.4.2 | 14,3 prosent | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `overtidstillegg_prosent` (hta-2026-2028) | Kap. 1 § 6.5.3 | 50 prosent | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `garantilonn` (hta-2026-2028) | Kap. 4 punkt 4.1 | tabell, 5 rader | ✅ samsvarer (09.12.2026). Alle 5 radene stemmer. | ikke kontrollert |
+| `timelonn_konstant` (hta-2026-2028) | Kap. 1 § 12.4 | 1400 | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `timelonn_arsverk_timer` (hta-2026-2028) | Kap. 1 § 12.4 | 1687,5 timer | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `timelonn_ferie_teller` (hta-2026-2028) | Kap. 1 § 12.4 | 100 | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `timelonn_ferie_nevner` (hta-2026-2028) | Kap. 1 § 12.4 | 112 | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `feriepenger_prosent` (hta-2026-2028) | Kap. 1 § 7.4.2 | 12 prosent | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `feriepenger_prosent_over_60` (hta-2026-2028) | Kap. 1 § 7.4.2 | 14,3 prosent | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `overtidstillegg_prosent` (hta-2026-2028) | Kap. 1 § 6.5.3 | 50 prosent | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `garantilonn` (hta-2026-2028) | Kap. 4 punkt 4.1 | tabell, 5 rader | ✅ samsvarer (14.12.2026). Alle 5 radene stemmer. | ikke kontrollert |
 | `garantilonn_ansiennitet` (hta-2026-2028) | Kap. 4 punkt 4.1 | liste: 0, 6, 8, 10, 16 | tabell eller liste, sjekkes ikke automatisk ennå | ikke kontrollert |
 
 **Innhold som bygger på kilden**
@@ -246,7 +244,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Lov om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven)
 
-`arbeidsmiljoloven` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://lovdata.no/lov/2005-06-17-62)
+`arbeidsmiljoloven` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://lovdata.no/lov/2005-06-17-62)
 
 **Innhold som bygger på kilden**
 
@@ -258,13 +256,13 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)
 
-`opplaeringslova` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://lovdata.no/lov/2023-06-09-30)
+`opplaeringslova` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://lovdata.no/lov/2023-06-09-30)
 
 **Regelverdier**
 
 | Verdi | Punkt | Tall | Automatisk sjekk | Din kontroll |
 |---|---|---|---|---|
-| `skolear_uker` (sfs2213-2026-2027) | § 14-1 første ledd | 38 uker | ✅ samsvarer (09.12.2026) | ikke kontrollert |
+| `skolear_uker` (sfs2213-2026-2027) | § 14-1 første ledd | 38 uker | ✅ samsvarer (14.12.2026) | ikke kontrollert |
 | `skolear_dager` (sfs2213-2026-2027) | § 14-1 første ledd | 190 dager | avledet av andre verdier | ikke kontrollert |
 
 **Innhold som bygger på kilden**
@@ -413,18 +411,18 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Forskrift om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringsforskrifta)
 
-`opplaeringsforskrifta` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://lovdata.no/forskrift/2024-06-03-900)
+`opplaeringsforskrifta` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://lovdata.no/forskrift/2024-06-03-900)
 
 **Regelverdier**
 
 | Verdi | Punkt | Tall | Automatisk sjekk | Din kontroll |
 |---|---|---|---|---|
-| `snitt_desimaler` (inntak-2024) | § 4-19 første ledd bokstav a og § 4-25 første ledd bokstav a | 2 | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `poeng_faktor` (inntak-2024) | § 4-19 første ledd bokstav a og § 4-25 første ledd bokstav a | 10 | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `valgfag_desimaler` (inntak-2024) | § 4-19 første ledd bokstav b | 2 | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `iv_im_verdi` (inntak-2024) | § 4-19 første ledd bokstav e og § 4-25 første ledd bokstav d | 0 | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `fravaer_grense_prosent` (vurdering-2025) | § 9-8 første ledd | 10 prosent | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `fravaer_skjonn_prosent` (vurdering-2025) | § 9-8 fjerde ledd | 15 prosent | ✅ samsvarer (09.12.2026) | ikke kontrollert |
+| `snitt_desimaler` (inntak-2024) | § 4-19 første ledd bokstav a og § 4-25 første ledd bokstav a | 2 | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `poeng_faktor` (inntak-2024) | § 4-19 første ledd bokstav a og § 4-25 første ledd bokstav a | 10 | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `valgfag_desimaler` (inntak-2024) | § 4-19 første ledd bokstav b | 2 | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `iv_im_verdi` (inntak-2024) | § 4-19 første ledd bokstav e og § 4-25 første ledd bokstav d | 0 | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `fravaer_grense_prosent` (vurdering-2025) | § 9-8 første ledd | 10 prosent | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `fravaer_skjonn_prosent` (vurdering-2025) | § 9-8 fjerde ledd | 15 prosent | ✅ samsvarer (14.12.2026) | ikke kontrollert |
 
 **Innhold som bygger på kilden**
 
@@ -673,7 +671,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Lov om private skolar med rett til statstilskot (privatskolelova)
 
-`privatskolelova` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://lovdata.no/lov/2003-07-04-84)
+`privatskolelova` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://lovdata.no/lov/2003-07-04-84)
 
 **Innhold som bygger på kilden**
 
@@ -683,7 +681,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Forskrift til privatskolelova (privatskoleforskrifta)
 
-`privatskoleforskrifta` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://lovdata.no/forskrift/2024-06-03-901)
+`privatskoleforskrifta` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://lovdata.no/forskrift/2024-06-03-901)
 
 **Innhold som bygger på kilden**
 
@@ -693,7 +691,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)
 
-`forvaltningsloven` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://lovdata.no/lov/1967-02-10)
+`forvaltningsloven` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://lovdata.no/lov/1967-02-10)
 
 **Innhold som bygger på kilden**
 
@@ -720,7 +718,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Lov om rett til innsyn i dokument i offentleg verksemd (offentleglova)
 
-`offentleglova` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://lovdata.no/lov/2006-05-19-16)
+`offentleglova` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://lovdata.no/lov/2006-05-19-16)
 
 **Innhold som bygger på kilden**
 
@@ -734,7 +732,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Lov om dokumentasjon og arkiv (arkivlova)
 
-`arkivlova` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://lovdata.no/lov/2025-06-20-96)
+`arkivlova` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://lovdata.no/lov/2025-06-20-96)
 
 **Innhold som bygger på kilden**
 
@@ -746,7 +744,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Forskrift om dokumentasjon og arkiv (arkivforskrifta)
 
-`arkivforskrifta` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://lovdata.no/forskrift/2025-12-17-2647)
+`arkivforskrifta` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://lovdata.no/forskrift/2025-12-17-2647)
 
 **Innhold som bygger på kilden**
 
@@ -759,7 +757,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger
 
-`forskrift-helse-miljo-skoler` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://lovdata.no/forskrift/2023-03-28-449)
+`forskrift-helse-miljo-skoler` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://lovdata.no/forskrift/2023-03-28-449)
 
 **Innhold som bygger på kilden**
 
@@ -769,7 +767,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Grep – fag, læreplaner, vurderingsordninger og årstimetall
 
-`udir-grep` · Kildesjekk: ⚠️ endret siden 09.12.2026, ikke gått gjennom · [Åpne kilden](https://www.udir.no/om-udir/data/kl06-grep/)
+`udir-grep` · Kildesjekk: ⚠️ endret siden 14.12.2026, ikke gått gjennom · [Åpne kilden](https://www.udir.no/om-udir/data/kl06-grep/)
 
 **Regelverdier**
 
@@ -801,7 +799,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Fag- og timefordeling og tilbudsstruktur for Kunnskapsløftet (Udir-1-2026)
 
-`udir-fag-og-timefordeling` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/regelverkstolkninger/opplaring/Innhold-i-opplaringen/udir-1-2026/)
+`udir-fag-og-timefordeling` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/regelverkstolkninger/opplaring/Innhold-i-opplaringen/udir-1-2026/)
 
 **Innhold som bygger på kilden**
 
@@ -836,7 +834,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Udir-1-2026, teksten øverst i rundskrivet
 
-`udir-fag-og-timefordeling-forside` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/regelverkstolkninger/opplaring/Innhold-i-opplaringen/udir-1-2026/)
+`udir-fag-og-timefordeling-forside` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/regelverkstolkninger/opplaring/Innhold-i-opplaringen/udir-1-2026/)
 
 **Innhold som bygger på kilden**
 
@@ -846,7 +844,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Registreringshåndboken, A03 Programområdekode
 
-`udir-regbok-programomradekode` · Kildesjekk: ⚠️ endret siden 26.10.2026, ikke gått gjennom · [Åpne kilden](https://regbok.udir.no/felt/?Id=1014307)
+`udir-regbok-programomradekode` · Kildesjekk: ⚠️ sjekken feilet (14.12.2026): Fant ikke innholdet (selektor «#maincolpage»). Siden kan ha fått ny struktur. · [Åpne kilden](https://regbok.udir.no/felt/?Id=1014307)
 
 **Innhold som bygger på kilden**
 
@@ -857,7 +855,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Yrkesfaglig fordypning for de yrkesfaglige utdanningsprogrammene (YFF), forskrift fastsatt av Utdanningsdirektoratet 3.11.2020
 
-`udir-yff-forskrift` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/utdanningslopet/videregaende-opplaring/felles-for-fagopplaringen/yrkesfagleg-fordjuping/yrkesfaglig-fordypning-for-de-yrkesfaglige-utdanningsprogrammene-yff/)
+`udir-yff-forskrift` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/utdanningslopet/videregaende-opplaring/felles-for-fagopplaringen/yrkesfagleg-fordjuping/yrkesfaglig-fordypning-for-de-yrkesfaglige-utdanningsprogrammene-yff/)
 
 **Innhold som bygger på kilden**
 
@@ -868,7 +866,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Føring av vitnemål og kompetansebevis for videregående opplæring, kapittel 3 Merknader til vitnemål og kompetansebevis
 
-`udir-foring-vitnemal-merknader` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/eksamen-og-prover/vitnemal-og-kompetansebevis/foring-vitnemal-kompetansebevis-vgs-25/3-merknader-til-vitnemal-og-kompetansebevis/)
+`udir-foring-vitnemal-merknader` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/eksamen-og-prover/vitnemal-og-kompetansebevis/foring-vitnemal-kompetansebevis-vgs-25/3-merknader-til-vitnemal-og-kompetansebevis/)
 
 **Innhold som bygger på kilden**
 
@@ -879,7 +877,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Registreringshåndboken, B16 FAM-kode og B17 FAM-merknad
 
-`udir-regbok-fam` · Kildesjekk: ⚠️ endret siden 26.10.2026, ikke gått gjennom · [Åpne kilden](https://regbok.udir.no/felt/?Id=1015037)
+`udir-regbok-fam` · Kildesjekk: ⚠️ sjekken feilet (14.12.2026): Fant ikke innholdet (selektor «#maincolpage»). Siden kan ha fått ny struktur. · [Åpne kilden](https://regbok.udir.no/felt/?Id=1015037)
 
 **Innhold som bygger på kilden**
 
@@ -889,7 +887,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Registreringshåndboken, B18 VMM-kode og B19 VMM-merknad
 
-`udir-regbok-vmm` · Kildesjekk: ⚠️ endret siden 26.10.2026, ikke gått gjennom · [Åpne kilden](https://regbok.udir.no/felt/?Id=1015039)
+`udir-regbok-vmm` · Kildesjekk: ⚠️ sjekken feilet (14.12.2026): Fant ikke innholdet (selektor «#maincolpage»). Siden kan ha fått ny struktur. · [Åpne kilden](https://regbok.udir.no/felt/?Id=1015039)
 
 **Innhold som bygger på kilden**
 
@@ -939,7 +937,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Læreplanverket (udir.no)
 
-`udir-lareplanverket` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/laring-og-trivsel/lareplanverket/)
+`udir-lareplanverket` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/laring-og-trivsel/lareplanverket/)
 
 **Innhold som bygger på kilden**
 
@@ -977,18 +975,18 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Forskrift om inntak til vidaregåande opplæring og formidling til læreplass i Vestland fylkeskommune
 
-`vestland-forskrift-inntak` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://lovdata.no/dokument/LF/forskrift/2020-09-29-3380)
+`vestland-forskrift-inntak` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://lovdata.no/dokument/LF/forskrift/2020-09-29-3380)
 
 **Regelverdier**
 
 | Verdi | Punkt | Tall | Automatisk sjekk | Din kontroll |
 |---|---|---|---|---|
-| `tilleggspoeng_mdd_1` (inntak-vestland-2024) | § 2-7 andre ledd | 3 | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `tilleggspoeng_mdd_2` (inntak-vestland-2024) | § 2-7 andre ledd | 6 | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `tilleggspoeng_mdd_3` (inntak-vestland-2024) | § 2-7 andre ledd | 9 | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `tilleggspoeng_idrett_1` (inntak-vestland-2024) | § 2-8 andre ledd | 3 | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `tilleggspoeng_idrett_2` (inntak-vestland-2024) | § 2-8 andre ledd | 6 | ✅ samsvarer (09.12.2026) | ikke kontrollert |
-| `tilleggspoeng_idrett_3` (inntak-vestland-2024) | § 2-8 andre ledd | 9 | ✅ samsvarer (09.12.2026) | ikke kontrollert |
+| `tilleggspoeng_mdd_1` (inntak-vestland-2024) | § 2-7 andre ledd | 3 | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `tilleggspoeng_mdd_2` (inntak-vestland-2024) | § 2-7 andre ledd | 6 | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `tilleggspoeng_mdd_3` (inntak-vestland-2024) | § 2-7 andre ledd | 9 | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `tilleggspoeng_idrett_1` (inntak-vestland-2024) | § 2-8 andre ledd | 3 | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `tilleggspoeng_idrett_2` (inntak-vestland-2024) | § 2-8 andre ledd | 6 | ✅ samsvarer (14.12.2026) | ikke kontrollert |
+| `tilleggspoeng_idrett_3` (inntak-vestland-2024) | § 2-8 andre ledd | 9 | ✅ samsvarer (14.12.2026) | ikke kontrollert |
 
 **Innhold som bygger på kilden**
 
@@ -1015,7 +1013,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Forskrift om skulereglar, Vestland fylkeskommune
 
-`vestland-forskrift-skulereglar` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://lovdata.no/dokument/LF/forskrift/2026-06-16-1587)
+`vestland-forskrift-skulereglar` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://lovdata.no/dokument/LF/forskrift/2026-06-16-1587)
 
 **Innhold som bygger på kilden**
 
@@ -1044,7 +1042,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Ord og omgrep i opplæringslova (nye og gamle begreper)
 
-`udir-ord-og-omgrep` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/ord-og-omgrep/)
+`udir-ord-og-omgrep` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/ord-og-omgrep/)
 
 **Innhold som bygger på kilden**
 
@@ -1055,7 +1053,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Veileder om tilpasset opplæring og individuell tilrettelegging
 
-`udir-veileder-tilpasset-opplaering` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/veileder-for-tilpasset-opplaring-og-individuell-tilrettelegging/)
+`udir-veileder-tilpasset-opplaering` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/veileder-for-tilpasset-opplaring-og-individuell-tilrettelegging/)
 
 **Innhold som bygger på kilden**
 
@@ -1096,7 +1094,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Særskilt språkopplæring
 
-`udir-sarskilt-sprakopplaring` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/sarskilt-sprakopplaring/)
+`udir-sarskilt-sprakopplaring` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/sarskilt-sprakopplaring/)
 
 **Innhold som bygger på kilden**
 
@@ -1116,7 +1114,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Innføringsopplæring
 
-`udir-innforingsopplaring` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/innforingsopplaring/)
+`udir-innforingsopplaring` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/innforingsopplaring/)
 
 **Innhold som bygger på kilden**
 
@@ -1131,7 +1129,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Tilrettelegge opplæringen for minoritetsspråklige og nyankomne elever
 
-`udir-minoritetsspraklige` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/laring-og-trivsel/minoritetsspraklige-og-nyankomne/minoritetsspraklige/tilrettelegge-opplaringen-for-minoritetsspraklige-og-nyankomne-elever/)
+`udir-minoritetsspraklige` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/laring-og-trivsel/minoritetsspraklige-og-nyankomne/minoritetsspraklige/tilrettelegge-opplaringen-for-minoritetsspraklige-og-nyankomne-elever/)
 
 **Innhold som bygger på kilden**
 
@@ -1144,7 +1142,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Retten til videregående opplæring
 
-`udir-retten-til-vgo` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/retten-til-videregaende-opplaring/)
+`udir-retten-til-vgo` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/retten-til-videregaende-opplaring/)
 
 **Innhold som bygger på kilden**
 
@@ -1256,7 +1254,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Elevundersøkelsen i videregående, Udirs statistikkbank
 
-`udir-elevundersokelsen` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/tall-og-forskning/brukerundersokelser/elevundersokelsen/resultater/offentlige-resultater-vgs/)
+`udir-elevundersokelsen` · Kildesjekk: ⚠️ endret siden 02.11.2026, ikke gått gjennom · [Åpne kilden](https://www.udir.no/tall-og-forskning/brukerundersokelser/elevundersokelsen/resultater/offentlige-resultater-vgs/)
 
 **Innhold som bygger på kilden**
 
@@ -1266,7 +1264,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Rett til mer opplæring
 
-`udir-mer-opplaering` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/retten-til-videregaende-opplaring/rett-til-mer-opplaring/)
+`udir-mer-opplaering` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/retten-til-videregaende-opplaring/rett-til-mer-opplaring/)
 
 **Innhold som bygger på kilden**
 
@@ -1293,7 +1291,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Rett til mer opplæring for voksne
 
-`udir-mer-opplaering-voksne` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/retten-til-videregaende-opplaring/rett-til-mer-opplaring-for-voksne/)
+`udir-mer-opplaering-voksne` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/retten-til-videregaende-opplaring/rett-til-mer-opplaring-for-voksne/)
 
 **Innhold som bygger på kilden**
 
@@ -1304,7 +1302,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Fullføringsretten for elever med individuelt tilrettelagt opplæring
 
-`udir-fullforingsretten-iop` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/retten-til-videregaende-opplaring/fullforingsretten-vgo-individuelt-tilrettelagt-opplaring/)
+`udir-fullforingsretten-iop` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/retten-til-videregaende-opplaring/fullforingsretten-vgo-individuelt-tilrettelagt-opplaring/)
 
 **Innhold som bygger på kilden**
 
@@ -1337,7 +1335,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Hvem er klageinstanser etter enkeltvedtak?
 
-`udir-klageinstanser` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/hvem-er-klageinstanser/)
+`udir-klageinstanser` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/hvem-er-klageinstanser/)
 
 **Innhold som bygger på kilden**
 
@@ -1463,7 +1461,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Regelverkstolkninger til opplæringslova (forarbeidene til hver paragraf)
 
-`udir-merknader-opplaeringslova` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/regelverkstolkninger/opplaring/lov-om-grunnskoleopplaringa-og-den-vidaregaande-opplaringa-opplaringslova/)
+`udir-merknader-opplaeringslova` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/regelverkstolkninger/opplaring/lov-om-grunnskoleopplaringa-og-den-vidaregaande-opplaringa-opplaringslova/)
 
 **Innhold som bygger på kilden**
 
@@ -1491,7 +1489,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Plikt til å følge opp fravær
 
-`udir-oppfolging-fravaer` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/plikt-til-a-folge-opp-fravar/)
+`udir-oppfolging-fravaer` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/plikt-til-a-folge-opp-fravar/)
 
 **Innhold som bygger på kilden**
 
@@ -1501,7 +1499,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Meldeplikt til barnevernet
 
-`udir-meldeplikt-barnevernet` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/meldeplikt-til-barnevernet/)
+`udir-meldeplikt-barnevernet` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/meldeplikt-til-barnevernet/)
 
 **Innhold som bygger på kilden**
 
@@ -1521,7 +1519,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Lov om straff (straffeloven)
 
-`straffeloven` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://lovdata.no/lov/2005-05-20-28)
+`straffeloven` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://lovdata.no/lov/2005-05-20-28)
 
 **Innhold som bygger på kilden**
 
@@ -1531,7 +1529,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Behandling av klager på standpunktkarakterer i fag
 
-`udir-klage-standpunkt` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/behandling-av-klager-pa-standpunktkarakterer-i-fag/)
+`udir-klage-standpunkt` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/behandling-av-klager-pa-standpunktkarakterer-i-fag/)
 
 **Innhold som bygger på kilden**
 
@@ -1549,7 +1547,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Generelt om særskilt tilrettelegging av eksamen
 
-`udir-sarskilt-tilrettelegging-eksamen` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/eksamen-og-prover/eksamen/sarskilt-tilrettelegging-av-eksamen/)
+`udir-sarskilt-tilrettelegging-eksamen` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/eksamen-og-prover/eksamen/sarskilt-tilrettelegging-av-eksamen/)
 
 **Innhold som bygger på kilden**
 
@@ -1560,7 +1558,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Administrere eksamen
 
-`udir-administrere-eksamen` · Kildesjekk: ⚠️ endret siden 09.12.2026, ikke gått gjennom · [Åpne kilden](https://www.udir.no/eksamen-og-prover/eksamen/administrere-eksamen/)
+`udir-administrere-eksamen` · Kildesjekk: ⚠️ endret siden 14.12.2026, ikke gått gjennom · [Åpne kilden](https://www.udir.no/eksamen-og-prover/eksamen/administrere-eksamen/)
 
 **Innhold som bygger på kilden**
 
@@ -1583,7 +1581,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Lærekandidat – din vei til yrkeslivet
 
-`udir-laerekandidatordningen` · Kildesjekk: i orden (09.12.2026) · [Åpne kilden](https://www.udir.no/utdanningslopet/videregaende-opplaring/larekandidatordningen/larekandidat--din-vei-til-yrkeslivet/)
+`udir-laerekandidatordningen` · Kildesjekk: i orden (14.12.2026) · [Åpne kilden](https://www.udir.no/utdanningslopet/videregaende-opplaring/larekandidatordningen/larekandidat--din-vei-til-yrkeslivet/)
 
 **Innhold som bygger på kilden**
 
@@ -1605,7 +1603,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Registreringshåndboken, B26 Karakterer og andre vurderingsuttrykk
 
-`udir-regbok-karakterer` · Kildesjekk: ⚠️ endret siden 09.11.2026, ikke gått gjennom · [Åpne kilden](https://regbok.udir.no/felt/?Id=1021153)
+`udir-regbok-karakterer` · Kildesjekk: ⚠️ sjekken feilet (14.12.2026): Fant ikke innholdet (selektor «#maincolpage»). Siden kan ha fått ny struktur. · [Åpne kilden](https://regbok.udir.no/felt/?Id=1021153)
 
 **Innhold som bygger på kilden**
 
@@ -1617,7 +1615,7 @@ Lenkesjekken 09.12.2026 fikk ikke svar fra noen av lenkene til nettstedene under
 
 ### Registreringshåndboken, oversikt over alle feltene
 
-`udir-regbok-oversikt` · Kildesjekk: ⚠️ endret siden 09.11.2026, ikke gått gjennom · [Åpne kilden](https://regbok.udir.no/oversikt)
+`udir-regbok-oversikt` · Kildesjekk: ⚠️ sjekken feilet (14.12.2026): Fant ikke innholdet (selektor «.variabel-container»). Siden kan ha fått ny struktur. · [Åpne kilden](https://regbok.udir.no/oversikt)
 
 **Innhold som bygger på kilden**
 
