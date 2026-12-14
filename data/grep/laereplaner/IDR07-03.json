@@ -1,0 +1,139 @@
+{
+ "kode": "IDR07-03",
+ "tittel": "Læreplan i friluftsliv",
+ "spraak": "nob",
+ "fastsatt": "2026-09-23",
+ "gyldigFra": "2027-08-01",
+ "kompetansemaalsett": [
+  {
+   "kode": "KV1202",
+   "tittel": "Kompetansemål og vurdering friluftsliv 3",
+   "fag": [
+    "IDR7Z05"
+   ],
+   "trinn": [
+    "Vg1",
+    "Vg2",
+    "Vg3"
+   ],
+   "ingress": "Mål for opplæringen er at eleven skal kunne",
+   "maal": [
+    {
+     "kode": "KM15270",
+     "tekst": "planlegge, gjennomføre og vurdere flerdøgnsturer til ulike årstider"
+    },
+    {
+     "kode": "KM15271",
+     "tekst": "planlegge, gjennomføre og vurdere aktiviteter med mål om mestring, naturopplevelser og fellesskap"
+    },
+    {
+     "kode": "KM15272",
+     "tekst": "anvende systematisk risikovurdering og risikohåndtering som grunnlag for gjennomføring av aktiviteter og turer"
+    },
+    {
+     "kode": "KM15273",
+     "tekst": "orientere i ulike naturmiljøer og til ulike årstider med og uten digitale hjelpemidler"
+    },
+    {
+     "kode": "KM15274",
+     "tekst": "utforske og reflektere over hvilken betydning friluftsliv og naturopplevelse har for identitet, livsmestring og folkehelse"
+    },
+    {
+     "kode": "KM15275",
+     "tekst": "utøve bærekraftig friluftsliv og drøfte hvordan friluftsliv påvirker natur og miljø"
+    },
+    {
+     "kode": "KM15276",
+     "tekst": "drøfte friluftslivets historie og filosofi, og reflektere over friluftslivets egenart, verdigrunnlag og anvendelsesområder, inkludert samiske og internasjonale perspektiver"
+    },
+    {
+     "kode": "KM15277",
+     "tekst": "planlegge aktiviteter og være veileder for ulike målgrupper"
+    },
+    {
+     "kode": "KM15278",
+     "tekst": "kritisk tolke og anvende informasjon fra digitale hjelpemidler i planlegging og gjennomføring av aktiviteter og turer"
+    }
+   ],
+   "underveis": [
+    "Underveisvurderingen skal bidra til å fremme læring og til å utvikle kompetanse i friluftsliv 3. Elevene viser og utvikler kompetanse gjennom å planlegge, gjennomføre og vurdere ulike typer friluftsliv til ulike årstider, også som veileder for ulike målgrupper. De viser kompetanse gjennom å utøve et bærekraftig friluftsliv der hensynet til naturen, friluftslivets egenart, tilrettelegging av naturopplevelser og betydningen for helse er sentralt. Kompetansen kommer også til syne og utvikles gjennom samarbeid, mestring og fellesskap.",
+    "Læreren skal legge til rette for elevmedvirkning og stimulere til lærelyst gjennom varierte friluftslivsturer og aktiviteter som åpner for at kompetanse og faglig utvikling hos elevene kan vises på ulike måter. Læreren skal være i dialog med elevene om utviklingen deres i friluftsliv, og elevene skal få mulighet til å prøve seg fram. Med utgangspunkt i kompetansen elevene viser, skal de få mulighet til å sette ord på hva de opplever at de får til, og reflektere over egen faglig utvikling. Læreren skal gi veiledning om videre læring slik at elevene kan bruke veiledningen for å styrke kompetansen sin i planlegging, gjennomføring og vurdering av friluftslivsturer, i anvendelse av basisferdigheter, tilrettelegging for naturopplevelser og refleksjon over friluftslivets egenart."
+   ],
+   "standpunkt": [
+    "Standpunktkarakteren skal være uttrykk for den samlede kompetansen eleven har ved avslutningen av opplæringen etter friluftsliv 3. Læreren skal planlegge og legge til rette for at eleven får vist kompetansen sin på varierte måter som inkluderer forståelse, refleksjon og kritisk tenkning, i ulike sammenhenger. Læreren skal sette karakter i friluftsliv 3 basert på kompetansen eleven har vist gjennom et bredt utvalg av friluftslivsturer og uteaktiviteter der eleven har tilegnet seg og anvendt ferdigheter og kunnskaper i ulike naturmiljøer og til ulike årstider. Samarbeid, aktiv deltakelse og evne til å ta ansvar er også vesentlige sider ved kompetansen i faget."
+   ]
+  }
+ ],
+ "vurderingsordning": [
+  {
+   "overskrift": "Standpunktvurdering",
+   "tekst": [
+    "Friluftsliv 1: Eleven skal ha én standpunktkarakter.",
+    "Friluftsliv 2: Eleven skal ha én standpunktkarakter.",
+    "Friluftsliv 3: Eleven skal ha én standpunktkarakter"
+   ]
+  },
+  {
+   "overskrift": "Eksamen for elever",
+   "tekst": [
+    "Friluftsliv 1: Eleven kan trekkes ut til en muntlig eksamen. Eksamen blir utarbeidet og sensurert lokalt. Eksamen skal ha forberedelsesdel.",
+    "Friluftsliv 2: Eleven kan trekkes ut til en muntlig eksamen. Eksamen blir utarbeidet og sensurert lokalt. Eksamen skal ha forberedelsesdel.",
+    "Friluftsliv 3: Eleven kan trekkes ut til en muntlig-praktisk eksamen. Eksamen blir utarbeidet og sensurert lokalt. Eksamen skal ha forberedelsesdel."
+   ]
+  },
+  {
+   "overskrift": "Eksamen for privatister",
+   "tekst": [
+    "Friluftsliv 1: Det er ingen privatistordning.",
+    "Friluftsliv 2: Det er ingen privatistordning.",
+    "Friluftsliv 3: Det er ingen privatistordning."
+   ]
+  }
+ ],
+ "ferdigheter": [
+  {
+   "kode": "GF1",
+   "tekst": [
+    "Muntlige ferdigheter i friluftsliv innebærer å beskrive og reflektere over kunnskaper, ferdigheter, erfaringer og opplevelser. Det innebærer også å spørre, veilede, oppmuntre og gi tilbakemeldinger i ulike situasjoner."
+   ]
+  },
+  {
+   "kode": "GF2",
+   "tekst": [
+    "Å kunne skrive i friluftsliv innebærer å beskrive erfaringer og opplevelser i naturen. Utarbeiding av turplaner, beredskapsplaner og risikoanalyser er sentralt."
+   ]
+  },
+  {
+   "kode": "GF3",
+   "tekst": [
+    "Å kunne lese i friluftsliv innebærer å forstå og bruke ulike former for faglitteratur, bruksanvisninger, instruksjoner, andre skriftlige kilder og kart på en hensiktsmessig måte."
+   ]
+  },
+  {
+   "kode": "GF4",
+   "tekst": [
+    "Å kunne regne i friluftsliv innebærer å måle, beregne og disponere avstander, høyder, tidsbruk, vekt og ernæring."
+   ]
+  },
+  {
+   "kode": "GF5",
+   "tekst": [
+    "Digitale ferdigheter i friluftsliv innebærer å bruke digitale hjelpemidler i arbeid med faget. Det innebærer også å innhente, bruke, navigere i og tolke digital informasjon på en hensiktsmessig og kritisk måte."
+   ]
+  }
+ ],
+ "temaer": [
+  {
+   "kode": "TT1",
+   "tekst": [
+    "I friluftsliv handler det tverrfaglige temaet folkehelse og livsmestring om at ferdsel og opphold i naturen bidrar til og påvirker den fysiske helsen positivt. Gjennom å delta i friluftsliv kan elevene utvikle et sosialt fellesskap hvor de kan mestre utfordringer i naturen alene og sammen. Det kan igjen bidra til at de utvikler et positivt selvbilde og får styrket psykisk helse."
+   ]
+  },
+  {
+   "kode": "TT3",
+   "tekst": [
+    "I friluftsliv handler det tverrfaglige temaet bærekraftig utvikling om at elevene skal utvikle bevissthet om hvordan menneskets levesett påvirker naturen og klimaet. Det handler også om å reflektere over ulike former for utmarksbruk i friluftsliv, og hvordan dette kan påvirke utøvelsen av lokalt friluftsliv, også knyttet til samisk kultur. Friluftsliv skal bidra til at elevene utvikler evne og vilje til å ta vare på miljøet, og det skal legge til rette for at elevene kan ferdes i naturen på en bærekraftig måte."
+   ]
+  }
+ ]
+}
