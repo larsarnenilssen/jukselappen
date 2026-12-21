@@ -1,5 +1,5 @@
 {
-  "kilde": "udir-nsr", "hentet": "2026-11-16T12:51:25.190Z", "antall": 563,
+  "kilde": "udir-nsr", "hentet": "2026-12-21T12:00:02.664Z", "antall": 562,
   "skoler": [
     {"id":"913711793","navn":"Akademiet Norsk restaurantskole Sti","fylke":"03","kommune":"0301","privat":true},
     {"id":"887664102","navn":"Akademiet Oslo AS","fylke":"03","kommune":"0301","privat":true},
@@ -67,7 +67,6 @@
     {"id":"973798995","navn":"Acta bibelskole","fylke":"11","kommune":"1103","privat":true},
     {"id":"987546603","navn":"Akademiet Sandnes","fylke":"11","kommune":"1108","privat":true},
     {"id":"974624532","navn":"Bergeland videregående skole","fylke":"11","kommune":"1103"},
-    {"id":"996768856","navn":"Bibelskolen Link","fylke":"11","kommune":"1103","privat":true},
     {"id":"913385632","navn":"Bryne vidaregåande skule","fylke":"11","kommune":"1121"},
     {"id":"974624478","navn":"Dalane videregående skole","fylke":"11","kommune":"1101"},
     {"id":"814245012","navn":"Fagopplæringen i Rogaland","fylke":"11","kommune":"1103"},
@@ -163,8 +162,8 @@
     {"id":"922244480","navn":"Privatistkontoret i Nordland","fylke":"18","kommune":"1804"},
     {"id":"974621274","navn":"Saltdal videregående skole","fylke":"18","kommune":"1840"},
     {"id":"874621382","navn":"Sandnessjøen videregående skole","fylke":"18","kommune":"1820"},
+    {"id":"974621053","navn":"Sortland videregående skole","fylke":"18","kommune":"1870"},
     {"id":"974621045","navn":"Sortland videregående skole avd Kleiva","fylke":"18","kommune":"1870"},
-    {"id":"974621053","navn":"Sortland videregående skole avd Sortland","fylke":"18","kommune":"1870"},
     {"id":"812885162","navn":"Sortland videregående skole avd Øksnes","fylke":"18","kommune":"1868"},
     {"id":"974621169","navn":"Vest-Lofoten videregående skole","fylke":"18","kommune":"1860"},
     {"id":"988519480","navn":"Akademiet Fredrikstad AS Privat videregående skole","fylke":"31","kommune":"3107","privat":true},

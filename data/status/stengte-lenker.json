@@ -1,5 +1,5 @@
 {
-  "sjekket": "2026-12-14",
+  "sjekket": "2026-12-21",
   "nettsteder": [
     {
       "vert": "inschool.zendesk.com",
@@ -24,6 +24,21 @@
         }
       ],
       "stikkprover": 0
+    },
+    {
+      "vert": "malemestreneioslo.no",
+      "lenker": [],
+      "stikkprover": 1
+    },
+    {
+      "vert": "okvekstagder.no",
+      "lenker": [],
+      "stikkprover": 1
+    },
+    {
+      "vert": "telemark.otek.no",
+      "lenker": [],
+      "stikkprover": 1
     },
     {
       "vert": "vilbli.no",
