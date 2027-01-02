@@ -1,0 +1,158 @@
+{
+ "kode": "TFU03-01",
+ "tittel": "Tårn- og fasadeurmakerfaget",
+ "spraak": "nob",
+ "fastsatt": "2026-11-06",
+ "gyldigFra": "2027-08-01",
+ "kompetansemaalsett": [
+  {
+   "kode": "KV1203",
+   "tittel": "Kompetansemål og vurdering tårn- og fasadeurmakerfaget",
+   "fag": [
+    "TFU3Z01"
+   ],
+   "trinn": [],
+   "ingress": "Mål for opplæringen er at lærlingen skal kunne",
+   "maal": [
+    {
+     "kode": "KM15296",
+     "tekst": "planlegge, gjennomføre, vurdere og dokumentere eget arbeid"
+    },
+    {
+     "kode": "KM15284",
+     "tekst": "finne og vurdere informasjon for å analysere faglige spørsmål og problemstillinger og bruke kildene på en måte som lar seg etterprøve"
+    },
+    {
+     "kode": "KM15285",
+     "tekst": "arbeide i tråd med antikvariske prinsipper, og gjøre rede for ressursutnyttelse, holdbarhet og kvalitet"
+    },
+    {
+     "kode": "KM15280",
+     "tekst": "samarbeide med andre yrkesgrupper og kulturminnemyndigheter for å sikre helhetlige løsninger og ivareta kulturarvperspektiver"
+    },
+    {
+     "kode": "KM15281",
+     "tekst": "feilsøke og utføre systematisk tilstandsvurdering av tårn- og fasadeuranlegg, antikke gulv- og veggur ut fra stilhistorie, urets historie, uranlegget, urets antikvariske og kulturhistoriske verdi"
+    },
+    {
+     "kode": "KM15283",
+     "tekst": "vurdere og velge tiltak for service, reparasjon, restaurering eller konservering basert på en helhetlig tilstandsvurdering og hensynet til vern og begrunne valgene"
+    },
+    {
+     "kode": "KM15286",
+     "tekst": "beskrive oppbygningen av og funksjonen til mekaniske, elektromekaniske og elektroniske uranlegg"
+    },
+    {
+     "kode": "KM15288",
+     "tekst": "beskrive antikke gulv- og veggurs oppbygging og funksjon med både ytre og indre faktorer"
+    },
+    {
+     "kode": "KM15297",
+     "tekst": "gjøre rede for elektroniske, elektriske og elektromekaniske komponenter i et uranlegg og utføre enkel feilsøking ut fra gjeldende lov- og regelverk"
+    },
+    {
+     "kode": "KM15289",
+     "tekst": "utføre service på mekaniske, elektroniske og elektromekaniske tårn- og fasadeur, og antikke gulv- og veggur"
+    },
+    {
+     "kode": "KM15282",
+     "tekst": "beregne tid og pris på egne tjenester og vurdere sammenhengen mellom materialvalg, produktivitet og lønnsomhet"
+    },
+    {
+     "kode": "KM15287",
+     "tekst": "lage skisser for hånd og utarbeide arbeidstegninger av urdeler digitalt og bruke disse i eget arbeid"
+    },
+    {
+     "kode": "KM15290",
+     "tekst": "reparere og reprodusere deler til tårn- og fasadeur og antikke gulv- og veggur"
+    },
+    {
+     "kode": "KM15291",
+     "tekst": "velge, bearbeide og ta i bruk ulike materialer, teknikker, maskiner, håndverktøy og utstyr tilpasset arbeidsoppgavene"
+    },
+    {
+     "kode": "KM15292",
+     "tekst": "anvende og vedlikeholde håndverktøy, maskiner og utstyr og følge gjeldende regelverk for helse, miljø og sikkerhet i arbeidet både i verkstedet og ute på arbeidsplassen"
+    },
+    {
+     "kode": "KM15298",
+     "tekst": "vurdere, reparere og tilpasse urkasser og festeanordninger, basert på originale tegninger, egne skisser, stil, alder og hensynet til vern og begrunne valgene"
+    },
+    {
+     "kode": "KM15293",
+     "tekst": "vurdere, velge og bruke egnet smøremiddel og metode til ulike materialer, til både nye og eldre store ur, og gjøre rede for hvordan ulike valg påvirker kvalitet og holdbarhet"
+    },
+    {
+     "kode": "KM15294",
+     "tekst": "bruke ulike rengjørings-, overflatebehandlings- og konserveringsteknikker for metall med tradisjonelle og moderne metoder i samsvar med bruksområder, antikvariske verdier og bevarings- og miljøhensyn"
+    },
+    {
+     "kode": "KM15295",
+     "tekst": "veilede kunder om valg og forventet resultat ut fra en tilstandsvurdering av urverket"
+    },
+    {
+     "kode": "KM15299",
+     "tekst": "utarbeide drift og vedlikeholdsplaner for urverket som ivaretar funksjon, sikkerhet og kulturminnehensyn"
+    },
+    {
+     "kode": "KM15279",
+     "tekst": "arbeide etter regelverk og avtaler som regulerer arbeidsforholdet i faget, og gjøre rede for arbeidsgiverens og arbeidstakerens plikter og rettigheter"
+    }
+   ],
+   "underveis": [
+    "Underveisvurderingen skal bidra til å fremme læring og til å utvikle kompetanse. Lærlingene viser og utvikler kompetanse i tårn- og fasadeurmakerfaget når de bruker kunnskaper, ferdigheter og kritisk tenkning til å løse arbeidsoppgaver i faget.",
+    "Instruktøren skal legge til rette for lærlingmedvirkning og stimulere til lærelyst gjennom varierte arbeidsoppgaver. Instruktøren og lærlingene skal være i dialog om lærlingenes utvikling i tårn- og fasadeurmakerfaget. Lærlingene skal få mulighet til å uttrykke hva de opplever at de mestrer, og reflektere over egen faglig utvikling. Instruktøren skal gi veiledning om videre læring og tilpasse opplæringen slik at lærlingene kan bruke veiledningen for å utvikle kompetansen sin i faget."
+   ],
+   "standpunkt": []
+  }
+ ],
+ "vurderingsordning": [
+  {
+   "overskrift": "Sluttvurdering",
+   "tekst": [
+    "Før svenneprøven må alle ha bestått en skriftlig eksamen laget ut fra læreplanen i faget. Eksamen utarbeides sentralt og sensureres lokalt. Eksamen skal ikke ha forberedelsesdel.",
+    "Opplæringen i tårn- og fasadeurmakerfaget skal avsluttes med en svenneprøve. Alle skal opp til svenneprøven, som skal gjennomføres innenfor en tidsramme på 6–10 virkedager."
+   ]
+  }
+ ],
+ "ferdigheter": [
+  {
+   "kode": "GF1",
+   "tekst": [
+    "Muntlige ferdigheter i tårn- og fasadeurmakerfaget innebærer å lytte til og gi respons i spontan og forberedt samtale. Muntlige ferdigheter innebærer også å bruke fagspråk i kommunikasjon med kunder, leverandører, kolleger og andre samarbeidspartnere og å tilpasse kommunikasjonen til mottaker og formål. Lærlingene utvikler muntlige ferdigheter når de drøfter, reflekterer og presenterer saker alene og i fellesskap."
+   ]
+  },
+  {
+   "kode": "GF2",
+   "tekst": [
+    "Å kunne skrive i tårn- og fasadeurmakerfaget innebærer å bruke fagspråk til å utforme tekster tilpasset mottaker og formål. Det innebærer å lage arbeidsbeskrivelser og å presentere og dokumentere arbeidsprosesser gjennom tekst og visualiseringer til kunder, kolleger, leverandører og andre samarbeidspartnere. Videre innebærer det å utforske og reflektere over faglige emner og problemstillinger, bygge opp argumentasjon og bruke kilder på en kritisk måte som lar seg etterprøve. Det innebærer også å revidere egne tekster."
+   ]
+  },
+  {
+   "kode": "GF3",
+   "tekst": [
+    "Å kunne lese i tårn- og fasadeurmakerfaget innebærer å finne og vurdere informasjon i faglitteratur, stilhistorie, ulike tekster, arbeidsbeskrivelser, tegninger, bilder, illustrasjoner, produktdatablad og lover og forskrifter. Videre innebærer det å sammenligne, tolke informasjon og trekke faglige slutninger ut fra kjent og ukjent fagstoff. Det innebærer også å bruke kilder på en kritisk måte som lar seg etterprøve."
+   ]
+  },
+  {
+   "kode": "GF4",
+   "tekst": [
+    "Å kunne regne i tårn- og fasadeurmakerfaget innebærer å hente ut, beskrive og tolke informasjon fra et tallmateriale. Det innebærer å bruke og bearbeide informasjonen for å forstå og vise sammenhenger og å sammenligne og presentere resultater på ulike måter. Videre innebærer det å beregne urverkets konstruksjon, form, struktur og proporsjoner og å konstruere og rekonstruere former. Det innebærer også å gjøre økonomiske beregninger i forbindelse med pristilbud."
+   ]
+  },
+  {
+   "kode": "GF5",
+   "tekst": [
+    "Digitale ferdigheter i tårn- og fasadeurmakerfaget innebærer å bruke digitale ressurser til å innhente informasjon og å kommunisere og presentere eget arbeid. Digitale ferdigheter innebærer videre å vurdere, bearbeide og sammenstille informasjon, være kildekritisk og vise til kilder. Det innebærer også å utvikle etisk bevissthet og vise digital dømmekraft ved å følge regler og normer."
+   ]
+  }
+ ],
+ "temaer": [
+  {
+   "kode": "TT3",
+   "tekst": [
+    "I tårn- og fasadeurmakerfaget handler det tverrfaglige temaet bærekraftig utvikling om å reflektere kritisk over valg av materialer, metoder, verktøy og maskiner i en etisk og bærekraftig restaurering av tårn- og fasadeur og antikke gulv- og veggur, og hvordan slike valg kan påvirke utslipp og miljøavtrykk. Videre handler det om vedlikehold, reparasjon og reproduksjon av deler med god og varig kvalitet. Bærekraftig utvikling handler også om fagets betydning i norsk tradisjon og kulturarv."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "kode": "AMF03-03",
+ "tittel": "Læreplan i vg3 anleggsmaskinførerfaget",
+ "spraak": "nob",
+ "fastsatt": "2026-08-26",
+ "gyldigFra": "2027-01-01",
+ "kompetansemaalsett": [
+  {
+   "kode": "KV1199",
+   "tittel": "Kompetansemål og vurdering vg3 anleggsmaskinførerfaget",
+   "fag": [
+    "AMF3Z02"
+   ],
+   "trinn": [
+    "Vg3"
+   ],
+   "ingress": "Mål for opplæringen er at lærlingen skal kunne",
+   "maal": [
+    {
+     "kode": "KM15221",
+     "tekst": "velge og bruke masseforflytningsmaskiner tilpasset arbeidsoppgaven, reflektere over konsekvensene for miljø og ressursbruk og iverksette tiltak"
+    },
+    {
+     "kode": "KM15244",
+     "tekst": "gjøre rede for oppbygging og riving av konstruksjoner og sammenhengen mellom disse."
+    },
+    {
+     "kode": "KM15222",
+     "tekst": "grave, laste, transportere, legge ut og finavrette ulike type masser."
+    },
+    {
+     "kode": "KM15223",
+     "tekst": "velge og bruke tilleggsutstyr i tråd med arbeidsoppdraget. reflektere over konsekvensen av feilbruk og iverksette tiltak som tiltak som hindrer skade på maskiner, utstyr og tredjeperson og som sikrer eksisterende infrastruktur"
+    },
+    {
+     "kode": "KM15224",
+     "tekst": "utføre vedlikehold og enkle reparasjoner på anleggsmaskinen"
+    },
+    {
+     "kode": "KM15225",
+     "tekst": "planlegge bygging av infrastruktur etter tegninger, beskrivelser og preaksepterte løsninger, stardarder og toleransestandarder ved å bruke ulike prosjektverktøy og vurdere konsekvenser av avvik fra toleransekravene"
+    },
+    {
+     "kode": "KM15226",
+     "tekst": "utarbeide framdriftsplaner, bestille og motta materialer, utstyr og massetyper og kontrollere kvalitet og mengde i tråd med arbeidsoppdraget"
+    },
+    {
+     "kode": "KM15239",
+     "tekst": "arbeide i tråd med gjeldende krav til helse, miljø og sikkerhet, bruke verne- og sikringsutstyr og reflektere over konsekvenser av ikke å følge kravene"
+    },
+    {
+     "kode": "KM15240",
+     "tekst": "risikovurdere arbeidsoppdrag, gjennomføre en sikker jobbanalyse og rapportere om uønskede hendelser"
+    },
+    {
+     "kode": "KM15241",
+     "tekst": "utføre grunnleggende førstehjelp"
+    },
+    {
+     "kode": "KM15227",
+     "tekst": "utføre arbeidsvarsling i henhold til gjeldende regelverk og arbeide i samsvar med en skiltplan"
+    },
+    {
+     "kode": "KM15228",
+     "tekst": "beregne areal, volum, vekt, høyde og vinkler i tråd med arbeidsoppdraget og vurdere konsekvenser ved feilmåling."
+    },
+    {
+     "kode": "KM15229",
+     "tekst": "kontrollere fall og plan i grøft, byggegrop og vei"
+    },
+    {
+     "kode": "KM15230",
+     "tekst": "sikre fastmerker og utmålte punkter og vurdere konsekvenser av feilmarginer"
+    },
+    {
+     "kode": "KM15242",
+     "tekst": "bruke GPS og maskinstyringssystemer ved bruk av masseforflytningsmaskiner"
+    },
+    {
+     "kode": "KM15231",
+     "tekst": "fundamentere grunnen, komprimere ulike massetyper og bygge opp og ta ned ulike konstruksjoner i henhold til tegninger og beskrivelser"
+    },
+    {
+     "kode": "KM15245",
+     "tekst": "Rive konstruksjoner etter tegninger, beskrivelser og toleransestandarder ved å bruke ulike prosjektverktøyr"
+    },
+    {
+     "kode": "KM15247",
+     "tekst": "vurdere ulike materialer for gjenbruk ved riving av konstruksjoner og drøfte hvordan gjenbruk kan påvirke miljøet og økonomien i et prosjekt."
+    },
+    {
+     "kode": "KM15232",
+     "tekst": "legge rør og montere kummer etter tegninger og beskrivelser"
+    },
+    {
+     "kode": "KM15233",
+     "tekst": "arbeide i tråd med ergonomiske prinsipper, reflektere over hvordan støy og vibrasjon påvirker yrkesutøveren og iverksette tiltak"
+    },
+    {
+     "kode": "KM15246",
+     "tekst": "følge gjeldende regelverk for behandling av asbest og kvarts, drøfte helsemessige konsekvenser ved behandling av disse og iverksette tiltak"
+    },
+    {
+     "kode": "KM15234",
+     "tekst": "reflektere over egen rolle som yrkesutøver, tilpasse kommunikasjon i ulike situasjoner og bruke fagterminologi for å kommunisere med kolleger og andre yrkesutøvere"
+    },
+    {
+     "kode": "KM15235",
+     "tekst": "behandle forurenset masse, uønskede planter og organismer og reflektere over konsekvensene av feilhåndtering og ulike løsninger som bidrar til å redusere miljøavtrykket og sikre effektiv ressursutnyttelse."
+    },
+    {
+     "kode": "KM15243",
+     "tekst": "kildesortere og håndtere avfall etter gjeldende regelverk"
+    },
+    {
+     "kode": "KM15248",
+     "tekst": "gjøre rede for bruksområdene til ombruksrapport, miljøkartleggingsrapport og analyserapporter."
+    },
+    {
+     "kode": "KM15236",
+     "tekst": "gjøre rede for og bruke kvalitetssikringssystemer og dokumentere eget arbeid"
+    },
+    {
+     "kode": "KM15237",
+     "tekst": "vurdere farer ved gjenstående sprengstoff, varsle om fare og iverksette tiltak for å fjerne sprengstoff"
+    },
+    {
+     "kode": "KM15238",
+     "tekst": "arbeide etter regelverk og avtaler som regulerer arbeidsforholdet i faget, gjøre rede for pliktene og rettighetene til arbeidsgiveren og arbeidstakeren og reflektere over krav og forventinger som stilles til et likeverdig og inkluderende yrkesfellesskap"
+    }
+   ],
+   "underveis": [
+    "Underveisvurderingen skal bidra til å fremme læring og til å utvikle kompetanse. Lærlingene viser og utvikler kompetanse i vg3 anleggsmaskinførerfaget når de bruker kunnskaper, ferdigheter og kritisk tenkning til å løse arbeidsoppgaver i faget.",
+    "Instruktøren skal legge til rette for lærlingmedvirkning og stimulere til lærelyst gjennom varierte arbeidsoppgaver. Instruktøren og lærlingene skal være i dialog om lærlingenes utvikling i vg3 anleggsmaskinførerfaget. Lærlingene skal få mulighet til å uttrykke hva de opplever at de mestrer, og reflektere over egen faglig utvikling. Instruktøren skal gi veiledning om videre læring og tilpasse opplæringen slik at lærlingene kan bruke veiledningen for å utvikle kompetansen sin i faget."
+   ],
+   "standpunkt": []
+  }
+ ],
+ "vurderingsordning": [
+  {
+   "overskrift": "Sluttvurdering",
+   "tekst": [
+    "Før fagprøven må alle som ikke har fulgt normalt opplæringsløp, ha bestått en skriftlig eksamen laget ut fra læreplanen i faget. Eksamen utarbeides sentralt og sensureres lokalt. Eksamen skal ikke ha forberedelsesdel.",
+    "Opplæringen i vg3 anleggsmaskinførerfaget skal avsluttes med en fagprøve. Alle skal opp til fagprøven, som skal gjennomføres over minst tre virkedager."
+   ]
+  }
+ ],
+ "ferdigheter": [
+  {
+   "kode": "GF1",
+   "tekst": [
+    "Muntlige ferdigheter i vg3 anleggsmaskinførerfaget innebærer å lytte til og gi respons i spontan og forberedt samtale. Det innebærer også å bruke fagterminologi i kommunikasjon med andre, å reflektere over og drøfte mulige valg og løsninger og å tilpasse kommunikasjonen til mottaker og formål."
+   ]
+  },
+  {
+   "kode": "GF2",
+   "tekst": [
+    "Å kunne skrive i vg3 anleggsmaskinførerfaget innebærer å bruke fagterminologi til å utforme tekster tilpasset mottaker og formål. Det innebærer også å utforske og reflektere over faglige emner og problemstillinger og å rapportere og dokumentere arbeid."
+   ]
+  },
+  {
+   "kode": "GF3",
+   "tekst": [
+    "Å kunne lese i vg3 anleggsmaskinførerfaget innebærer å finne og vurdere informasjon i ulike tekster, arbeidsbeskrivelser, tegninger, bruksanvisninger, standarder og toleransestandarder og regelverk. Det innebærer også å sammenligne og tolke informasjon og å trekke faglige slutninger ut fra kjent og ukjent fagstoff."
+   ]
+  },
+  {
+   "kode": "GF4",
+   "tekst": [
+    "Å kunne regne i vg3 anleggsmaskinførerfaget innebærer å hente ut, beskrive og tolke informasjon fra et tallmateriale. Videre innebærer det å beregne lengde, areal, volum og vekt knyttet til arbeidsoperasjonen. Det innebærer også å beregne radier, vinkler og fall og å foreta økonomiske beregninger i forbindelse med drift og pristilbud."
+   ]
+  },
+  {
+   "kode": "GF5",
+   "tekst": [
+    "Digitale ferdigheter i vg3 anleggsmaskinførerfaget innebærer å bruke digitale ressurser til å drive prosjekter, rapportere, dokumentere og kommunisere. Videre innebærer det å søke etter og innhente informasjon og å vurdere troverdigheten til informasjonen. Det innebærer også å vurdere og reflektere over egen rolle på nett og utøve god digital dømmekraft."
+   ]
+  }
+ ],
+ "temaer": [
+  {
+   "kode": "TT3",
+   "tekst": [
+    "I vg3 anleggsmaskinførerfaget handler det tverrfaglige temaet bærekraftig utvikling om å velge materialer og verktøy som bidrar til energieffektiv og varig infrastruktur. Videre handler det om å bruke maskiner og utstyr med tanke på å ivareta det indre og ytre miljøet. Bærekraftig utvikling handler også om å ta vare på bygningsmaterialer for gjenbruk ved riving og ombygging av konstruksjoner. Bærekraftig utvikling handler også om å håndtere avfall for å gjøre belastningen på miljøet så liten som mulig."
+   ]
+  }
+ ]
+}

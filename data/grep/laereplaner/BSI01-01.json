@@ -1,0 +1,215 @@
+{
+ "kode": "BSI01-01",
+ "tittel": "Berekraft, samfunn og innovasjon",
+ "spraak": "nno",
+ "fastsatt": "2026-11-25",
+ "gyldigFra": "2027-08-01",
+ "kompetansemaalsett": [
+  {
+   "kode": "KV1204",
+   "tittel": "Kompetansemål og vurdering berekraft og samfunn",
+   "fag": [
+    "BSI1Z01"
+   ],
+   "trinn": [
+    "Vg2"
+   ],
+   "ingress": "Mål for opplæringa er at eleven skal kunne",
+   "maal": [
+    {
+     "kode": "KM15300",
+     "tekst": "finne og vurdere informasjon for å analysere faglege spørsmål og problemstillingar"
+    },
+    {
+     "kode": "KM15301",
+     "tekst": "gjere greie for korleis menneskeleg aktivitet og vekstorientert økonomisk tenking har skapt utfordringar for ressursbruk, klima og miljø i ulike delar av verda, og utforske både lokale og globale løysingar"
+    },
+    {
+     "kode": "KM15302",
+     "tekst": "diskutere kva for nokre land og regionar som har hatt og har det største ansvaret for klimaendringar, og kven som blir råka hardast, og vurdere tiltak som kan bidra til rettferdige løysingar på globalt og lokalt nivå"
+    },
+    {
+     "kode": "KM15303",
+     "tekst": "gjere greie for kva vippepunkt er i naturen og samfunnet, og utforske korleis ulike natur- og samfunnssystem heng saman"
+    },
+    {
+     "kode": "KM15304",
+     "tekst": "gjere greie for korleis ulike økonomiske perspektiv og modellar kan brukast til å vurdere konsekvensar for natur og samfunn på kort og lang sikt"
+    },
+    {
+     "kode": "KM15305",
+     "tekst": "vurdere om og korleis natursynet, forvaltninga og tradisjonskunnskapen til samar og andre urfolk kan bidra til meir berekraftige løysingar i dagens naturforvaltning"
+    },
+    {
+     "kode": "KM15306",
+     "tekst": "drøfte korleis ulike former for etisk tenking kan gi ulike perspektiv på berekraftsutfordringar og bidra til å finne moglege løysingar"
+    },
+    {
+     "kode": "KM15307",
+     "tekst": "drøfte betydninga av tverrfaglegheit og samarbeid i arbeidet med berekraftig omstilling og tilpassing av samfunnet"
+    },
+    {
+     "kode": "KM15308",
+     "tekst": "gjere greie for likskapar og forskjellar mellom levekår og livskvalitet og reflektere over samanhengen mellom berekraft, sosiale forhold og livskvalitet på både samfunns- og individnivå"
+    },
+    {
+     "kode": "KM15309",
+     "tekst": "gjere greie for internasjonale avtalar for berekraftig utvikling og drøfte kva betydning slike avtalar har for miljø og samfunn"
+    },
+    {
+     "kode": "KM15310",
+     "tekst": "gjere greie for hovudtrekk i naturforvaltninga i Noreg og vurdere styrkane og svakheitene til forvaltninga"
+    },
+    {
+     "kode": "KM15311",
+     "tekst": "gjere greie for korleis demokratiske prosessar påverkar arbeidet med berekraftig utvikling, og drøfte påverknadsmoglegheitene til individ og grupper lokalt og globalt"
+    },
+    {
+     "kode": "KM15312",
+     "tekst": "drøfte korleis ulike interesser og ideologiske ståstader rundt berekraftig utvikling kan føre til konflikter og påverke den offentlege debatten og politikkutforminga"
+    }
+   ],
+   "underveis": [
+    "Undervegsvurderinga skal bidra til å fremje læring og til å utvikle kompetanse i berekraft og samfunn. Elevane viser og utviklar kompetanse i faget når dei bruker faglege modellar og teoriar til å forstå samanhengar mellom natur og samfunn og korleis menneskeleg aktivitet har påverka og påverkar naturen og samfunnet. Vidare viser og utviklar elevane kompetanse når dei innhentar og vurderer informasjon kritisk, drøftar handlingsalternativ i arbeidet med berekraft på individ- og samfunnsnivå og vurderer etiske sider ved ulike utfordringar og løysingar. Elevane viser òg kompetanse når dei åleine eller i samarbeid med andre utforskar og foreslår løysingar der dei dreg vekslar på kunnskap frå fleire fagfelt.",
+    "Læraren skal leggje til rette for elevmedverknad og stimulere til lærelyst gjennom varierte arbeidsmåtar. I tillegg må elevane få jobbe med å forstå faglege modellar og teoriar, utforske aktuelle utfordringar ved berekraftig utvikling, diskutere etiske perspektiv og utvikle nye idear og løysingar saman. Læraren skal vere i dialog med elevane om utviklinga deira i berekraft og samfunn, og elevane skal få høve til å prøve seg fram. Med utgangspunkt i kompetansen elevane viser, skal dei få høve til å setje ord på kva dei opplever at dei får til, og reflektere over si eiga faglege utvikling. Læraren skal gi rettleiing om vidare læring og tilpasse opplæringa slik at elevane kan bruke rettleiinga for å utvikle kompetansen sin i berekraft og samfunn."
+   ],
+   "standpunkt": [
+    "Standpunktkarakteren skal vere uttrykk for den samla kompetansen eleven har ved avslutninga av opplæringa etter berekraft og samfunn. Læraren skal planleggje og leggje til rette for at eleven får vist kompetansen sin på varierte måtar som inkluderer forståing, refleksjon og kritisk tenking, i ulike samanhengar. Læraren skal setje karakter i berekraft og samfunn basert på kompetansen eleven har vist ved å formidle innsikt i ulike emne, samanhengar og problemstillingar og ved å bruke faglege modellar og teoriar til å vurdere ei omstilling og tilpassing av samfunnet for ei meir berekraftig utvikling."
+   ]
+  },
+  {
+   "kode": "KV1205",
+   "tittel": "Kompetansemål og vurdering berekraft og innovasjon",
+   "fag": [
+    "BSI1Z02"
+   ],
+   "trinn": [
+    "Vg2",
+    "Vg3"
+   ],
+   "ingress": "Mål for opplæringa er at eleven skal kunne",
+   "maal": [
+    {
+     "kode": "KM15313",
+     "tekst": "finne og vurdere informasjon for å analysere faglege spørsmål og problemstillingar"
+    },
+    {
+     "kode": "KM15314",
+     "tekst": "gjere greie for korleis den teknologiske utviklinga har påverka og påverkar miljø og samfunn, og drøfte korleis teknologi og innovasjon kan bidra i arbeidet med å finne meir berekraftige løysingar"
+    },
+    {
+     "kode": "KM15315",
+     "tekst": "gjere greie for korleis bruk av ressursar som energi, mineral og areal kan skape konfliktar og utfordringar for berekraft, og foreslå konkrete løysingar som kan bidra til ressurseffektivisering"
+    },
+    {
+     "kode": "KM15316",
+     "tekst": "gjere greie for kva sirkulærøkonomi er, gi døme på sirkulære verdikjeder og samarbeid mellom bedrifter, og drøfte korleis dette kan bidra til å redusere klima- og miljøbelastninga og gi ein meir effektiv ressursbruk"
+    },
+    {
+     "kode": "KM15317",
+     "tekst": "utforske korleis innovasjon og entreprenørskap kan bidra til berekraftig utvikling, og utvikle, vurdere og forbetre forslag til løysingar, produkt eller tenester som kan bidra til meir berekraftige samfunn"
+    },
+    {
+     "kode": "KM15318",
+     "tekst": "utforske og vurdere korleis samarbeid mellom ulike næringar, sektorar og fagområde kan bidra til utvikling av innovative og berekraftige løysingar"
+    },
+    {
+     "kode": "KM15319",
+     "tekst": "gjere greie for korleis samfunnsplanlegging kan førebyggje negative konsekvensar og redusere risiko knytt til naturfarar, naturtap og klimaendringar"
+    },
+    {
+     "kode": "KM15320",
+     "tekst": "gjere greie for korleis etisk tenking og sosialt entreprenørskap kan brukast i innovasjonsarbeid, og korleis det kan bidra til betre klima, miljø og sosiale forhold"
+    },
+    {
+     "kode": "KM15321",
+     "tekst": "gjere greie for korleis vi kan analysere eit produkt eller eit system sin påverknad på klima, miljø og ressursbruk, og gjennomføre ei livsløpsvurdering"
+    },
+    {
+     "kode": "KM15322",
+     "tekst": "vurdere lokale verksemder sitt arbeid med berekraft"
+    },
+    {
+     "kode": "KM15323",
+     "tekst": "gjere greie for korleis eit tiltak kan gi ulike utfall avhengig av kva berekraftsperspektiv som blir vurderte, og drøfte korleis ein kan unngå eller redusere negative konsekvensar"
+    }
+   ],
+   "underveis": [
+    "Undervegsvurderinga skal bidra til å fremje læring og til å utvikle kompetanse i berekraft og innovasjon. Elevane viser og utviklar kompetanse i faget når dei bruker faglege modellar og teoriar til å forstå samanhengar mellom natur og samfunn. Vidare viser og utviklar elevane kompetanse når dei innhentar og vurderer informasjon kritisk, drøftar handlingsalternativ i arbeidet med berekraft på individ- og samfunnsnivå og vurderer etiske sider ved ulike utfordringar og løysingar. Elevane viser òg kompetanse når dei åleine eller i samarbeid med andre utforskar og foreslår løysingar der dei dreg vekslar på kunnskap frå fleire fagfelt.",
+    "Læraren skal leggje til rette for elevmedverknad og stimulere til lærelyst gjennom varierte arbeidsmåtar. I tillegg må elevane få jobbe med å forstå faglege modellar og teoriar, utforske aktuelle utfordringar ved berekraftig utvikling, diskutere etiske perspektiv og utvikle nye idear og løysingar saman. Læraren skal vere i dialog med elevane om utviklinga deira i berekraft og innovasjon, og elevane skal få høve til å prøve seg fram. Med utgangspunkt i kompetansen elevane viser, skal dei få høve til å setje ord på kva dei opplever at dei får til, og reflektere over si eiga faglege utvikling. Læraren skal gi rettleiing om vidare læring og tilpasse opplæringa slik at elevane kan bruke rettleiinga for å utvikle kompetansen sin i berekraft og innovasjon."
+   ],
+   "standpunkt": [
+    "Standpunktkarakteren skal vere uttrykk for den samla kompetansen eleven har ved avslutninga av opplæringa etter berekraft og innovasjon. Læraren skal planleggje og leggje til rette for at eleven får vist kompetansen sin på varierte måtar som inkluderer forståing, refleksjon og kritisk tenking, i ulike samanhengar. Læraren skal setje karakter i berekraft og innovasjon basert på kompetansen eleven har vist ved å formidle innsikt i ulike emne, samanhengar og problemstillingar og ved å bruke faglege modellar og teoriar til å vurdere omstillinga av samfunnet og eigne løysingar for ei meir berekraftig utvikling."
+   ]
+  }
+ ],
+ "vurderingsordning": [
+  {
+   "overskrift": "Standpunktvurdering",
+   "tekst": [
+    "Berekraft og samfunn: Eleven skal ha éin standpunktkarakter.",
+    "Berekraft og innovasjon: Eleven skal ha éin standpunktkarakter."
+   ]
+  },
+  {
+   "overskrift": "Eksamen for elevar",
+   "tekst": [
+    "Berekraft og samfunn: Eleven kan trekkjast ut til ein munnleg eksamen. Eksamen blir utarbeidd og sensurert lokalt. Eksamen skal ha førebuingsdel.",
+    "Berekraft og innovasjon: Eleven kan trekkjast ut til ein munnleg eksamen. Eksamen blir utarbeidd og sensurert lokalt. Eksamen skal ha førebuingsdel."
+   ]
+  },
+  {
+   "overskrift": "Eksamen for privatistar",
+   "tekst": [
+    "Berekraft og samfunn: Privatisten skal opp til ein munnleg eksamen. Eksamen blir utarbeidd og sensurert lokalt. Fylkeskommunen avgjer om privatistar skal få førebuingsdel ved lokalt gitt eksamen.",
+    "Berekraft og innovasjon: Privatisten skal opp til ein munnleg eksamen. Eksamen blir utarbeidd og sensurert lokalt. Fylkeskommunen avgjer om privatistar skal få førebuingsdel ved lokalt gitt eksamen."
+   ]
+  }
+ ],
+ "ferdigheter": [
+  {
+   "kode": "GF1",
+   "tekst": [
+    "Munnlege ferdigheiter i berekraft, samfunn og innovasjon inneber å uttrykkje eigne meiningar, lytte til og gi respons i spontan og førebudd samtale. Det inneber òg å bruke fagomgrep i drøfting av og refleksjon over faglege emne, byggje opp argumentasjon og tilpasse munnleg tekst til mottakaren og formålet. Vidare inneber det å gjere greie for årsakssamanhengar, stille kritiske spørsmål og bruke kjelder på ein kritisk måte som lar seg etterprøve."
+   ]
+  },
+  {
+   "kode": "GF2",
+   "tekst": [
+    "Å kunne skrive i berekraft, samfunn og innovasjon inneber å bruke fagspråk for å forme ut tekstar tilpassa mottakaren og formålet. Det betyr også å strukturere fagstoff, å argumentere og å vise korleis relevant kunnskap frå fleire fagområde kan brukast på ulike problemstillingar. Vidare inneber det å bruke kjelder på ein kritisk måte som lar seg etterprøve. Det inneber òg å revidere eigne tekstar."
+   ]
+  },
+  {
+   "kode": "GF3",
+   "tekst": [
+    "Å kunne lese i berekraft, samfunn og innovasjon inneber å finne og å bruke varierte kjelder for å setje seg inn i faglege tema og problemstillingar. Det inneber òg å samanlikne, tolke og systematisere informasjon i ulike tekstar for å trekkje faglege slutningar. Vidare inneber det å vurdere ulike perspektiv og formål med tekstar og å utøve god kjeldekritikk."
+   ]
+  },
+  {
+   "kode": "GF4",
+   "tekst": [
+    "Å kunne rekne i berekraft, samfunn og innovasjon inneber å hente ut, beskrive og tolke informasjon frå talmateriale i tabellar, statistikk og grafiske framstillingar. Det inneber å gjere berekningar, å vise samanhengar og å samanlikne, vurdere og presentere resultat med utgangspunkt i tabellar og diagram."
+   ]
+  },
+  {
+   "kode": "GF5",
+   "tekst": [
+    "Digitale ferdigheiter i berekraft, samfunn og innovasjon inneber å bruke digitale ressursar til å søkje etter og innhente relevant og påliteleg informasjon og til å kommunisere og presentere eige arbeid. Digitale ferdigheiter inneber vidare å vurdere, behandle og samanstille informasjon. Det inneber òg å vere klar over eigarforhold og bruk og deling av eigne og andre sine data, å utvikle etisk medvit og å vise digital dømmekraft."
+   ]
+  }
+ ],
+ "temaer": [
+  {
+   "kode": "TT2",
+   "tekst": [
+    "I berekraft, samfunn og innovasjon handlar det tverrfaglege temaet demokrati og medborgarskap om korleis samspelet mellom samfunn, demokrati og politisk styring påverkar samfunnsutviklinga og ressursfordelinga i eit lokalt og globalt perspektiv. Det handlar også om korleis politiske og økonomiske system kan vere både ein pådrivar og ein barriere for å skape løysingar. Vidare handlar det om korleis ein som medborgar har påverknadskraft gjennom å delta i demokratiske prosessar."
+   ]
+  },
+  {
+   "kode": "TT3",
+   "tekst": [
+    "I berekraft, samfunn og innovasjon handlar det tverrfaglege temaet berekraftig utvikling om å sjå samanhengen mellom sosiale, økonomiske og miljømessige forhold. Det inneber å sjå korleis utviklinga i samfunnet har betra levekåra, men samstundes skapt miljømessige utfordringar. Berekraftig utvikling i dette faget handlar både om å forstå årsakene til klima- og miljøkrisene vi står i, og om korleis vi kan finne etiske, rettferdige og innovative løysingar."
+   ]
+  }
+ ]
+}
